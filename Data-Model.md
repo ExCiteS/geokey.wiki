@@ -84,6 +84,8 @@ created_at          | DateTime     | Date and time, when the project was created
 
 # FeatureType
 
+Within each Project a number of FeatureTypes is defined, which are used to describe which information information a contributing user is expected to provide. FeatureTypes are used to validate user inputs on Observations and to create forms for user interfaces. 
+
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
 id                  | integer                 | A unique identifier for a feature type. 
