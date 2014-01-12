@@ -20,7 +20,7 @@ A registered user on the platform, who performs certain actions. The platform us
 
 # UserGroup
 
-A UserGroup grants certain rights to its members. UserGroup is an abstract entity and instantiated by ProjectAdminGroup, ProjectContributorGroup or ViewUserGroup.
+A UserGroup grants certain rights to its members. UserGroup is an abstract entity and instantiated by [ProjectAdminGroup](Data-Model#projectadmingroup), [ProjectContributorGroup](Data-Model#projectcontributorgroup) or [ViewUserGroup]](Data-Model#viewusergroup).
 
 **Properties**
 
@@ -28,7 +28,7 @@ Field name | Type         | Description
 -----------|--------------|------------
 id         | integer      | A unique identifier for the UserGroup.
 name       | varchar(100) | The name of the UserGroup.
-users      | User[]       | A set of Users that are member of the Group.
+users      | [User](Data-Model#user)[]       | A set of Users that are member of the Group.
 
 ## ProjectAdminGroup
 
@@ -36,9 +36,9 @@ Grants administration permissions for a Project to the members of this group. Me
 
 **Properties**
 
-Field name | Type         | Description
------------|--------------|------------
-project    | Project      | Reference to the Project this group is assigned. 
+Field name | Type                           | Description
+-----------|--------------------------------|------------
+project    | [Project](Data-Model#project) | Reference to the Project this group is assigned. 
 
 ## ProjectContributorGroup
 
@@ -46,9 +46,9 @@ Grants contribution permissions for a Project to the members of this group. Memb
 
 **Properties**
 
-Field name | Type         | Description
------------|--------------|------------
-project    | Project      | Reference to the Project this group is assigned. 
+Field name | Type                           | Description
+-----------|--------------------------------|------------
+project    | [Project](Data-Model#project) | Reference to the Project this group is assigned.
 
 ## ViewGroup
 
@@ -62,6 +62,7 @@ can_admin  | Bool         | If `True` the members of this group are permitted to
 can_edit   | Bool         | If `True` the members of this group are permitted to edit existing Features and Observations of the View. 
 can_read   | Bool         | If `True` the members of this group are permitted to access the data and download in machine readable formats — such as JSON, XML or CSV.
 can_view   | Bool         | If `True` the members of this group are permitted to access pre-rendered maps of the data through a web-compliant image format (e.g.; PNG, JPEG)  — for instance using a tile map service.
+view       | [View](Data-Model#view)
 
 # Project
 
