@@ -20,7 +20,7 @@ A registered user on the platform, who performs certain actions. The platform us
 
 # UserGroup
 
-A UserGroup grants certain rights to its members. UserGroup is an abstract entity and instantiated by [ProjectAdminGroup](Data-Model#projectadmingroup), [ProjectContributorGroup](Data-Model#projectcontributorgroup) or [ViewUserGroup]](Data-Model#viewusergroup).
+A UserGroup grants certain rights to its members. UserGroup is an abstract entity and instantiated by [ProjectAdminGroup](Data-Model#projectadmingroup), [ProjectContributorGroup](Data-Model#projectcontributorgroup) or [ViewUserGroup](Data-Model#viewusergroup).
 
 **Properties**
 
@@ -48,7 +48,7 @@ Grants contribution permissions for a Project to the members of this group. Memb
 
 Field name | Type                           | Description
 -----------|--------------------------------|------------
-project    | [Project](Data-Model#project) | Reference to the Project this group is assigned.
+project    | [Project](Data-Model#project)  | Reference to the Project this group is assigned.
 
 ## ViewGroup
 
@@ -62,7 +62,7 @@ can_admin  | Bool         | If `True` the members of this group are permitted to
 can_edit   | Bool         | If `True` the members of this group are permitted to edit existing Features and Observations of the View. 
 can_read   | Bool         | If `True` the members of this group are permitted to access the data and download in machine readable formats — such as JSON, XML or CSV.
 can_view   | Bool         | If `True` the members of this group are permitted to access pre-rendered maps of the data through a web-compliant image format (e.g.; PNG, JPEG)  — for instance using a tile map service.
-view       | [View](Data-Model#view)
+view       | [View](Data-Model#view) | Reference to the view the group is assigned to.
 
 # Project
 
