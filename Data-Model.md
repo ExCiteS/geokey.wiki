@@ -1,5 +1,3 @@
-[Headers](#headers)  
-
 # Overview
 
 Participatory mapping activities are organised into Projects. Each Project has a different objective and geographic extent. Users who are members of a Project contribute perceptions or measurements of their environment to a Project. 
