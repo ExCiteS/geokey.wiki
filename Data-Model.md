@@ -23,8 +23,58 @@ A registered user on the platform, who performs certain actions. The platform us
 A UserGroup grants certain rights to its members. UserGroup is an abstract entity and instantiated by ProjectAdminGroup, ProjectContributorGroup or ViewUserGroup.
 
 **Properties**
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+
+Field name | Type         | Description
+-----------|--------------|------------
+id         | integer      | A unique identifier for the UserGroup.
+name       | varchar(100) | The name of the UserGroup.
+users      | User[]       | A set of Users that are member of the Group.
+
+## ProjectAdminGroup
+
+Grants administration permissions for a Project to the members of this group. Members can therefore alter name, description and status of a Project, add and edit Views as well as manage contributed data. By default the creator of a project is automatically added to this group. 
+
+**Properties**
+
+Field name | Type         | Description
+-----------|--------------|------------
+project    | Project      | Reference to the Project this group is assigned. 
+
+## ProjectContributorGroup
+
+Grants contribution permissions for a Project to the members of this group. Members are therefore allowed to add new Features and Observations to the Project. By default this group has no Users. 
+
+**Properties**
+
+Field name | Type         | Description
+-----------|--------------|------------
+project    | Project      | Reference to the Project this group is assigned. 
+
+## ViewGroup
+
+A ViewGroup is an instance of a UserGroup that grants permissions to its members to work with a View.
+
+**Properties**
+
+Field name | Type         | Description
+-----------|--------------|------------
+can_admin  | Bool         | If `True` the members of this group are permitted to administer the View, i.e. changing names and descriptions as well as defining new or altering existing Filters for the View. Permissions further include all of the following.
+can_edit   | Bool         | If `True` the members of this group are permitted to edit existing Features and Observations of the View. 
+can_read   | Bool         | If `True` the members of this group are permitted to access the data and download in machine readable formats — such as JSON, XML or CSV.
+can_view   | Bool         | If `True` the members of this group are permitted to access pre-rendered maps of the data through a web-compliant image format (e.g.; PNG, JPEG)  — for instance using a tile map service.
+
+# Project
+
+Participatory mapping activities are organised into Projects. Each Project has a different objective and geographic extent. 
+
+**Properties**
+
+Field name          | Type         | Description
+--------------------|--------------|------------
+id                  | integer      | A unique identifier for a project. 
+name                | varchar(100) | **Optional.** The detailed description of the nature of the project. 
+isprivate           | Bool         | Indicates whether the Project can be accessed by the public or only by project members. Defaults to `False`. 
+everyonecontributes | Bool         | Indicates whether all registered users of a system can contribute data to the project. If `False` only members of the ProjectContributorGroup or the ProjectAdministratorGroup can contribute data to the project. Defaults to `True`.
+status              | integer      | The status of the project. Must be one of `0` - Active, `1` - Inactive, `4` - Deleted.
+creator             | [User](#user) | Reference to the User who created the project.
+created_at          | DateTime     | Date and time, when the project was created.
