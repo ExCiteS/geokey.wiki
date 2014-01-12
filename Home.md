@@ -9,5 +9,6 @@ Welcome to the Open Community Maps Wiki.
 ## Developer Guide
 
 * [[Data Model]]
+* System architecture
 * API for Ajax request from backend administration interface
 * Public API for third-party applications
