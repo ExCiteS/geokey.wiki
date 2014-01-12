@@ -76,5 +76,5 @@ name                | varchar(100) | **Optional.** The detailed description of t
 isprivate           | Bool         | Indicates whether the Project can be accessed by the public or only by project members. Defaults to `False`. 
 everyonecontributes | Bool         | Indicates whether all registered users of a system can contribute data to the project. If `False` only members of the ProjectContributorGroup or the ProjectAdministratorGroup can contribute data to the project. Defaults to `True`.
 status              | integer      | The status of the project. Must be one of `0` - Active, `1` - Inactive, `4` - Deleted.
-creator             | [User](#User) | Reference to the User who created the project.
+creator             | [User](Data-Model#User) | Reference to the User who created the project.
 created_at          | DateTime     | Date and time, when the project was created.
