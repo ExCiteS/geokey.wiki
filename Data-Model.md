@@ -81,3 +81,16 @@ everyonecontributes | Bool         | Indicates whether all registered users of a
 status              | integer      | The status of the project. Must be one of `0` - Active, `1` - Inactive, `4` - Deleted.
 creator             | [User](Data-Model#user) | Reference to the User who created the project.
 created_at          | DateTime     | Date and time, when the project was created.
+
+# FeatureType
+
+Field name          | Type                    | Description
+--------------------|-------------------------|------------
+id                  | integer                 | A unique identifier for a feature type. 
+name                | varchar(100)            | The name of the feature type.
+description         | text                    | The detailed description of the nature of the feature type. 
+status              | integer                 | The status of the feature type. Must be one of `1` - Active or `2` - Inactive. A FeatureType cannot be deleted as existing features may rely on its definition. The Incative status indicates that the FeatureType is not visible from the list of available feature types in a project.
+creator             | [User](Data-Model#user) | Reference to the User who created the project.
+created_at          | DateTime                | Date and time, when the project was created.
+project             | [Project](Data-Model#project)  | Reference to the Project this FeatureType is assigned.
+
