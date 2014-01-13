@@ -69,7 +69,11 @@ project_id  |  integer  |  The unique identifier for a project.
 
 #### Request body parameters
 
+N/A
+
 #### Response fields
+
+N/A
 
 #### Response codes
 
@@ -107,7 +111,7 @@ Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 id          |  integer  |  A unique identifier for a user group.    
 name        |  String   |  The name of the user group.   
-users       |  Array    |  An array of user objects that are members of this groups. For documentation refer to...   
+users       |  Array    |  An array of user objects that are members of this groups. 
 
 
 #### Response codes
@@ -138,7 +142,11 @@ user_id     |  integer  |  The unique identifier for the user to be removed from
 
 #### Request body parameters 
 
+N/A
+
 #### Response fields
+
+N/A
 
 #### Response codes
 
