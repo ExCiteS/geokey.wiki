@@ -155,3 +155,69 @@ Field name          | Type           | Description
 id                  |  integer       |  A unique identifier for a LookupValue   
 value               |  varchar(100)  |  The value of the Lookup.   
 field               |  [LookupField](Data-Model#lookupfield)   |  A reference to the LookupField. 
+
+
+## Feature
+
+A feature represents a location at which one or more [Observations](Data-Model#observation) have been contributed.
+
+**Properties**
+
+Field name   | Type           | Description
+-------------|----------------|------------
+id           |  integer       |  A unique identifier for a Feature.    
+name         |  varchar(100)  |  The name of the Feature.   
+description  |  text          |  Optional. The detailed description of the nature of the Feature.    
+geometry     |  Geometry      |  Location and shape of the Feature. Must be set in ESPG:4326.   
+project      |  [Project](Data-Model#project)       |  Reference to the Project to which the Feature has been contributed to.   
+featuretype  |  [FeatureType](Data-Model#featuretype)   |  Reference to the FeatureType of the Feature.   
+status       |  integer       |  The status of the feature. Must be one of `0` - Active, `1` - Inactive, `2` - Review.
+creator      |  [User](Data-Model#user)          |  Reference to the User who created the Feature.   
+created_at   |  Timestamp     |  Date and time, when the Feature was created. 
+
+## Observation
+
+An [Observation](Data-Model#observation)  stores a subjective perception or measurement at a certain location ([Feature](Data-Model#feature) ).
+
+**Properties**
+
+Field name | Type         | Description
+-----------|--------------|------------
+id         |  integer     |  A unique identifier for a Observation.    
+data       |  Dictionary  |  Key-value-pairs characterising the Observation. Mandatory keys and allowed data type and value ranges are defined through the FeatureType of the parent Feature.   
+feature    |  [Feature](Data-Model#feature)     |  Reference to the Feature of the Observation.   
+status     |  integer     |  The status of the observation. Must be one of `0` - Active, `1` - Inactive, `2` - Review.
+creator    |  [User](Data-Model#user)        |  Reference to the User who created the Feature.   
+created_at |  Timestamp   |  Date and time, when the Feature was created.
+
+## Comment
+
+[Users](Data-Model#user) can comment on [Features](Data-Model#feature) and [Observations](Data-Model#observation) to discuss issues. In order to foster discussions [User](Data-Model#user) can further comment on comments. 
+
+**Properties**
+
+Field name | Type         | Description
+-----------|--------------|------------
+id         |  integer     |  A unique identifier for a Comment.    
+text       |  text        |  The content of the Comment.   
+respondsto |  [Comment](Data-Model#comment)     |  Optional. Reference to the original Comment of this Comment is a response to another one.    
+commentto  |  [Feature](Data-Model#feature)/[Observation](Data-Model#observation)  |  Reference to either the Feature or the Observation to which the Comment is related.   
+status     |  Boolean     |  The status of the project. Must be one of Active or Deleted.   
+creator    |  [User](Data-Model#user)        |  Reference to the User who created the Feature.   
+created_at |  Timestamp   |  Date and time, when the Feature was created.   
+
+## View
+
+A *View* provides access to a subset of all *Features* contributed to a [Project](Data-Model#project) and its [Observations](Data-Model#observation). Query sets, which define a [View](Data-Model#view) are created by selecting which [FeatureTypes](Data-Model#featuretype) are added to the [View](Data-Model#view) and by defining filtering rules to select corresponding [Observations](Data-Model#observation). 
+
+**Properties**
+
+Field name  | Type          | Description
+------------|---------------|------------
+id          |  integer      |  A unique identifier for a View.    
+name        |  varchar(100) |  The name of the View.   
+description |  text         |  Optional. The detailed description of the nature of the Observation.    
+project     |  [Project](Data-Model#project)      |  Reference to the parent Project of the View.   
+status      |  integer      |  The status of the project. Must be one of Active or Deleted.   
+creator     |  [User](Data-Model#user)         |  Reference to the User who created the View.   
+created_at  |  Timestamp    |  Date and time, when the View was created.
