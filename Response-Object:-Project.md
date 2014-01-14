@@ -10,7 +10,7 @@ created_at  |  Timestamp |  Date and time, when the project was created.
 isprivate   |  Boolean   |  `true` – If project shall be private, `false` – If project shall be public   
 everyonecontributes      |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.    
 admins      |  Object    |  A [usergroup object](Response-Object%3A-UserGroup) providing a list of users of administrators of the project. 
-contributors |  Object   |  A [usergroup object](Response-Object%3A-UserGroup) providing a list list of users of contributors of the project. 
+contributors |  Object   |  A [usergroup object](Response-Object%3A-UserGroup) providing a list list of users of contributors of the project. May be empty.
 
 #### Example
 
