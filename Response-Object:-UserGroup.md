@@ -4,7 +4,7 @@ Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 id          |  integer  |  A unique identifier for the user group.    
 name        |  String   |  The name of the user group.   
-users       |  Array    |  Array of user objects.
+users       |  Array    |  Array of [user objects](Reponse-Object%3A-User).
 
 #### Example
 
