@@ -14,7 +14,7 @@ N/A
 
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
-projects    | Array     | Array of [projects](Response-Object:-Project). 
+projects    | Array     | Array of [projects](Response-Object%3A-Project). 
 
 #### Response codes
 
