@@ -10,11 +10,11 @@ Welcome to the Open Community Maps Wiki.
 
 * [[Data Model]]
 * [[System architecture]]
+* [[Ajax API]]
   * [Update a project](AJAX-API%3A-Update-a-Project)
   * [Delete a project](AJAX-API%3A-Delete-a-Project)
   * [Add a user to a usergroup](AJAX-API%3A-Add-user-to-user-group)
   * [Remove a user from a usergroup](AJAX-API%3A-Remove-a-user-from-a-usergroup)
-* [[Ajax API]]
 * [[Public API for third-party applications]]
   * [Get a list of all projects](Public-API%3A-Get-a-list-of-all-projects)
   * [Get a single project](Public-API%3A-Get-a-single-project)
