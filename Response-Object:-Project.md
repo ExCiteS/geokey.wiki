@@ -20,11 +20,35 @@ contributors |  Object  |  A usergroup object providing a list list of user obje
   "status": 0, 
   "name": "Public Project", 
   "description": "Test description" 
-  "creator": {[[Link to user]]}, 
+  "creator": {
+    "id": 31,
+    "username": "eric", 
+    "first_name": "Eric", 
+    "last_name": "Cantona", 
+    "email": "eric@cantona.fr"
+  }, 
   "created_at": "2014-01-14T14:05:51.349Z", 
   "isprivate": false,
   "everyonecontributes": true, 
-  "admins": {[[Link to usergroup]]}, 
-  "contributors": {[[Link to usergroup]]},
+  "admins": {
+    "id": 17, 
+    "name": "Administrators", 
+    "users": [
+      {
+         "id": 12
+         "username": "george", 
+         "first_name": "George", 
+         "last_name": "Best", 
+         "email": "eric@best.uk"
+      }, {
+        "id": 11,
+        "username": "eric", 
+        "first_name": "Eric", 
+        "last_name": "Cantona", 
+        "email": "eric@cantona.fr"
+      }
+    ]
+  }, 
+  "contributors": []
 }
 ````````````````````````````
