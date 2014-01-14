@@ -51,7 +51,7 @@ contributors |  Object  |  A usergroup object providing a list list of user obje
   }, 
   "contributors": {
     "id": 18, 
-    "name": "Administrators", 
+    "name": "Contributors", 
     "users": []
   }
 }
