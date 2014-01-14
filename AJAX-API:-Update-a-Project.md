@@ -24,7 +24,7 @@ everyonecontributes     |  Boolean  |  `true` – If every registered user of th
 
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
-project     | Object    | The updated project object.   
+project     | Object    | The updated [project object](Response-Object%3A-Project).
 
 #### Response codes
 
