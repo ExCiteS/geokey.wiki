@@ -9,7 +9,7 @@ Use of the API is be restricted as follows:
 
 API endpoints:
 
-* Update a project
+* [Update a project](AJAX-API%3A-Update-a-Project)
 * Delete a project
 * Add a user to a usergroup
 * Remove a user from a usergroup
