@@ -1,4 +1,4 @@
 Public API for third-party applications
 
-* [[Public API: Get a list of all projects]]
+* [Get a list of all projects](Public-API%3A-Get-a-list-of-all-projects)
 * [[Get a single project]]
