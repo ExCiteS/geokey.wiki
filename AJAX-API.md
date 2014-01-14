@@ -10,6 +10,6 @@ Use of the API is be restricted as follows:
 API endpoints:
 
 * [Update a project](AJAX-API%3A-Update-a-Project)
-* Delete a project
-* Add a user to a usergroup
+* [Delete a project](AJAX-API%3A-Delete-a-Project)
+* [Add a user to a usergroup](AJAX-API%3A-Add-user-to-user-group)
 * Remove a user from a usergroup
