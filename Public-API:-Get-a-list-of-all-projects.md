@@ -14,7 +14,7 @@ N/A
 
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
-projects    | Array     | Array of [projects](Public-API%3A-Get-a-list-of-all-projects). 
+projects    | Array     | Array of [projects](Response-Object:-Project). 
 
 #### Response codes
 
