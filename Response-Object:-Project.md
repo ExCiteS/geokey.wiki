@@ -1,3 +1,5 @@
+#### Reponse parameters
+
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 id          |  integer  |  A unique identifier for a project.    
@@ -9,3 +11,20 @@ isprivate   |  Boolean  |  `true` – If project shall be private, `false` – I
 everyonecontributes     |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.    
 admins      |  Object  |  A usergroup object providing a list of user objects of administrators of the project. 
 contributors |  Object  |  A usergroup object providing a list list of user objects of contributors of the project. 
+
+#### Example
+
+````````````````````````````
+{
+  "id": 26,
+  "status": 0, 
+  "name": "Public Project", 
+  "description": "Test description" 
+  "creator": {[[Link to user]]}, 
+  "created_at": "2014-01-14T14:05:51.349Z", 
+  "isprivate": false,
+  "everyonecontributes": true, 
+  "admins": {[[Link to usergroup]]}, 
+  "contributors": {[[Link to usergroup]]},
+}
+````````````````````````````
