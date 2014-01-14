@@ -2,7 +2,7 @@ Public API for third-party applications
 
 ## Get a list of all projects
 
-* API endpoint: `/projects`
+* API endpoint: `/api/projects`
 * HTTP method: `GET`
 * Authorisation: Required
 
