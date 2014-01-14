@@ -10,5 +10,5 @@ Welcome to the Open Community Maps Wiki.
 
 * [[Data Model]]
 * System architecture
-* [[API for Ajax request from backend administration interface]]
+* [[Ajax API]]
 * Public API for third-party applications
