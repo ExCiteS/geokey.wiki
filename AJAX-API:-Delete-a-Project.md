@@ -6,7 +6,7 @@
 
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
-project_id  |  integer  |  The unique identifier for a project.    
+project_id  |  integer  |  The unique identifier for the project.    
 
 
 #### Request body parameters
