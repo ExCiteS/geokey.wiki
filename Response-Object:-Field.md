@@ -8,7 +8,7 @@ description  | String    | A detailed description of the nature of the field.
 status       | Integer   | `0` – if active; `1` – if inactive
 minval       | Numeric   | Optional, only available if the field is of type NumericField. The minimum value allowed as input for this field.
 maxval       | Numeric   | Optional, only available if the field is of type NumericField. The maximum value allowed as input for this field.
-lookupvalues | Array     | Optional, only available if the field is of type LookupField. An Array of lookup value objects.
+lookupvalues | Array     | Optional, only available if the field is of type LookupField. An Array of [lookup value objects](Reponse-Field%3A-LookupValue).
 
 #### Example
 ````````````````````````````
