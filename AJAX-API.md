@@ -14,7 +14,6 @@ API endpoints:
   * [Delete a project](AJAX-API%3A-Delete-a-Project)
   * [Add a user to a usergroup](AJAX-API%3A-Add-user-to-user-group)
   * [Remove a user from a usergroup](AJAX-API%3A-Remove-a-user-from-a-usergroup)
-
 * Feature types
   * [Update a feature type](AJAX-API%3A-Update-a-FeatureType)
   * [Update a field](AJAX-API%3A-Update-a-Field)
