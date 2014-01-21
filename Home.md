@@ -20,3 +20,9 @@ Welcome to the Open Community Maps Wiki.
   * Projects
     * [Get a list of all projects](wiki/Public-API%3A-Get-a-list-of-all-projects)
     * [Get a single project](wiki/Public-API%3A-Get-a-single-project)
+
+  * Feature types
+    * [Update a feature type](wiki/AJAX-API%3A-Update-a-FeatureType)
+    * [Update a field](wiki/AJAX-API%3A-Update-a-Field)
+    * [Add a lookup value to a field](wiki/AJAX-API%3A-Add-a-lookup-value-to-a-field)
+    * [Remove a lookup value from a field](wiki/AJAX-API%3A-Remove-a-user-from-a-usergroup)
