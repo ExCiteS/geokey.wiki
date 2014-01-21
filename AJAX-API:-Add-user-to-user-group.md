@@ -31,7 +31,7 @@ Code  |  Reason
  200  |  The user has been added successfully.   
  400  |  The user that is supposed to be added and identified by userId in the request body was not found in the database.    
  401  |  The user that has been identified with the request is not member of the administrators group and therefore not allowed to add users to the user group of  the project.   
- 404  |  The project identified by project_id was not found in the database or has been deleted. The user group identified by group_id was not found in the database or is not assigned to the project.
+ 404  |  The project identified by project_id was not found in the database or has been deleted. <br> The user group identified by group_id was not found in the database or is not assigned to the project.
 
 #### Example response
 
