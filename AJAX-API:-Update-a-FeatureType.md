@@ -36,6 +36,9 @@ Code  |  Reason
 ````````````````````````````
 { 
   "featuretype": {
+    "id": 17, 
+    "name": "Feature type", 
+    "description": "new description"
     "status": 0, 
     "fields": [
       {
@@ -59,10 +62,7 @@ Code  |  Reason
         "id": 33, 
         "name": "Text field"
       }
-    ], 
-    "id": 17, 
-    "name": "Feature type", 
-    "description": "new description"
+    ]
   }
 }
 ````````````````````````````
