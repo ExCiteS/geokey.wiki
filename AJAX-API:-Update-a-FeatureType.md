@@ -56,11 +56,11 @@ Code  |  Reason
         ], 
       }, 
       {
-        "status": 0, 
-        "description": "Text field description", 
-        "required": false, 
         "id": 33, 
-        "name": "Text field"
+        "name": "Text field",
+        "description": "Text field description", 
+        "status": 0, 
+        "required": false
       }
     ]
   }
