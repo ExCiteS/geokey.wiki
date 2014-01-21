@@ -23,6 +23,8 @@ Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 field       |  Object   |  A [field object](Response-Object%3A-Field) of the updated field.
 
+#### Response codes
+
 Code  |  Reason
 ------|-----------------------------------------
 200   | The lookup value has been updated successfully.
