@@ -35,7 +35,7 @@ Code  |  Reason
 
 ````````````````````````````
 { 
-"featuretype": {
+  "featuretype": {
     "status": 0, 
     "fields": [
       {
