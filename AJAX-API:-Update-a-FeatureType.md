@@ -35,16 +35,18 @@ Code  |  Reason
 
 ````````````````````````````
 { 
-  "featuretype": {
+    "featuretype": {
     "id": 17, 
     "name": "Feature type", 
-    "description": "new description"
+    "description": "new description",
     "status": 0, 
     "fields": [
       {
-        "status": 0, 
+        "id": 34, 
+        "name": "Lookup field",
         "description": "Lookup field description", 
         "required": false, 
+        "status": 0, 
         "lookupvalues": [
           {
             "status": 1, 
@@ -52,8 +54,6 @@ Code  |  Reason
             "name": "Gonzo"
           }
         ], 
-        "id": 34, 
-        "name": "Lookup field"
       }, 
       {
         "status": 0, 
