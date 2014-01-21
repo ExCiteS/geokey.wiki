@@ -6,7 +6,7 @@ id          | Integer   | A unique identifier for the feature type.
 name        | String    | A name for the feature type.
 description | String    | A detailed description of the nature of the feature type.
 status      | Integer   | `0` – if active; `1` – if inactive
-fields      | Array     | An Array of field objects.
+fields      | Array     | An Array of [field objects](Response-Object%3A-Field).
 
 #### Example response
 
