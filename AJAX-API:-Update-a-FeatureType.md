@@ -12,6 +12,8 @@ featuretype_id | integer | The unique identifier for a feature type.
 
 #### Request body parameters 
 
+All parameters are optional. If an parameter is not provided the respective parameter remains unchanged.
+
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 description |  String   |  The detailed description of the nature of the project.    
