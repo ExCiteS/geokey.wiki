@@ -38,11 +38,18 @@ The field identified by field_id was not found in the database or is not assigne
 ````````````````````````````
 { 
   "field": {
-    "id": 41, 
-    "name": "Text field",
-    "description": "Text field description", 
-    "status": 1, 
-    "required": false
+    "id": 34, 
+    "name": "Lookup field",
+    "description": "Lookup field description", 
+    "required": false, 
+    "status": 0, 
+    "lookupvalues": [
+      {
+        "id": 19, 
+        "name": "Gonzo",
+        "status": 0
+      }
+    ], 
   }
 }
 ````````````````````````````
