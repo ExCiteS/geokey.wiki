@@ -26,7 +26,7 @@ field       |  Object   |  A [field object](Response-Object%3A-Field) of the upd
 Code  |  Reason
 ------|-----------------------------------------
 200   | The field has been updated successfully.
-400   | The values that were provide for the parameters were invalid; e.g., an invalid status code has been provided. 
+400   | The values that were provided for the parameters are invalid; e.g., an invalid status code has been provided. 
 401   | The user that has been identified with the request is not member of the project's administrators group and therefore not allowed to update the field.
 404   | The project identified by project_id was not found in the database or has been deleted. <br> The feature type identified by featuretype_id was not found in the database or is not assigned to the project. <br>
 The field identified by field_id was not found in the database or is not assigned to the feature type.
