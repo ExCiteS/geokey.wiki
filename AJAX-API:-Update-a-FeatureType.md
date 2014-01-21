@@ -35,7 +35,7 @@ Code  |  Reason
 
 ````````````````````````````
 { 
-    "featuretype": {
+  "featuretype": {
     "id": 17, 
     "name": "Feature type", 
     "description": "new description",
