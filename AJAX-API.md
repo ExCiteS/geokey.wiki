@@ -19,3 +19,8 @@ API endpoints:
   * [Update a field](AJAX-API%3A-Update-a-Field)
   * [Add a lookup value to a field](AJAX-API%3A-Add-a-lookup-value-to-a-field)
   * [Remove a lookup value from a field](AJAX-API%3A-Remove-a-lookup-value-from-a-field)
+* Views
+  * [Update a view](AJAX-API%3A-Update-a-view)
+  * [Delete a view](AJAX-API%3A-Delete-a-view)
+  * [Add user to user group](AJAX-API%3A-Add-user-to-user-group-in-view)
+  * [Remove user from a user group ](AJAX-API%3A-Remove-user-from-a-user-group-in-view)
