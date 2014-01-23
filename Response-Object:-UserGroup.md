@@ -34,11 +34,7 @@ can_edit    | Boolean  | If `true` the members of this group are permitted to ed
         "email": "carlos@valderama.de", 
         "id": 437
       }
-    ], 
-    "view": {
-      "id": 73,
-      "name": "Feature type"
-    }
+    ]
   }
 }
 ````````````````````````````
