@@ -12,6 +12,7 @@ featuretype | Object    | The minified [feature type object](Response-Object%3A-
 
 #### Example
 
+````````````````````````````
 {
   "id": 66, 
   "name": "View name", 
@@ -34,3 +35,4 @@ featuretype | Object    | The minified [feature type object](Response-Object%3A-
     "name": "Project"
   }, 
 }
+````````````````````````````
