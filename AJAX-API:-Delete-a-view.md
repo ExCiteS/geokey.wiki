@@ -19,6 +19,8 @@ Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 success     | String    | Success message
 
+#### Response codes
+
 Code  |  Reason
 ------|-----------------------------------------
  200  |  The view has been deleted successfully.   
