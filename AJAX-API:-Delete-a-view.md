@@ -23,6 +23,6 @@ success     | String    | Success message
 
 ````````````````````````````
 {
-  "success": ""The view has been deleted."
+  "success": "The view has been deleted."
 }
 ````````````````````````````
