@@ -23,7 +23,7 @@ Code  |  Reason
 ------|-----------------------------------------
  200  |  The view has been deleted successfully.   
  401  |  The user that has been identified with the request is not member of the project's administrators group and therefore not allowed to delete the view.   
- 404  |  The project identified by the given project_id could not be found in the database or the project has been deleted. <br> The project identified by the given project_id could not be found in the database or the project has been deleted. 
+ 404  |  The project identified by the given project_id could not be found in the database or the project has been deleted. <br> The view identified by the given view_id could not be found in the database or the project has been deleted. 
 
 #### Example response:
 
