@@ -109,8 +109,14 @@ Shared generic functionality to be used with the admin app.
 
 ### AJAX API 
 
-Find the code in `opencomap/app/ajaxapi`
+Contains functionality to process asynchronous HTTP request from the web-based administration.
+
+* Find the code in `opencomap/app/ajaxapi`
+* Api endpoints are documented [here](Public-API-for-third-party-applications)
 
 ### Public API
 
-Find the code in `opencomap/app/publicapi`
+Contains functionality to process HTTP request from third-party applications.
+
+* Find the code in `opencomap/app/publicapi`
+* Api endpoints are documented [here](AJAX-API)
