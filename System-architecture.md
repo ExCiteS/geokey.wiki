@@ -1,4 +1,10 @@
-The system consists of several layers, each addressing different tasks. 
+The system consists of several layers, each addressing different tasks. The core is the [backend](#backend), which includes the model and authorisation functionality.
+
+On the of the backend, specific applications can be built to address certain use cases and to provide access to information stored on the platform. Currently, there a three applications available that utilise the backend: 
+
+* Web-based administration to set up the platform and its projects, etc.
+* AJAX is utilised the web-based administration to edit information on projects, etc.
+* Public API to be used by third-party applications to interact with the platform.
 
 ## Backend
 
@@ -91,19 +97,15 @@ Contains the following:
   * [Leaflet](http://leafletjs.com/)
 * **ccs**: Costum CSS. Partly overrides Bootstrap's defaults.
 * **img**: Images used in the interface
-* **js**: JavaScript used in the interface. Currently includes:
-  * _admin.control.ajax.js_: Wrapper for AJAX requests to the AJAX API
-  * _admin.ui.descriptioneditor.js_: Handles editing of descriptions on top of pages.
-  * _admin.ui.field.js_: Handles everything related to editing fields. Currently only includes editing and saving minimum and maximum values of numeric fields.
-  * _admin.ui.field.lookup.js_: Handles adding and removing accepted values to lookup fields.
-  * _admin.ui.forms.validate.js_: Validates form inputs before submitting.
-  * _admin.ui.maps.js_: Everything related to maps. Currently only creates the blank map. 
-  * _admin.ui.messages.js_: Displays error and success messages.
-  * _admin.ui.project.usergroups.js_: Handles switch of `everyonecancontribute` option.
-  * _admin.ui.updater.js_: Updates projects, feature types, fields and views. 
-  * _admin.ui.usergroup.js_: Handles adding and removing users to and from user groups. 
-  * _admin.ui.view.usergroups.js_: Updates the permissions of a view user group.
+* **js**: JavaScript used in the interface.
+
 #### Libs
+
+Shared generic functionality to be used with the admin app. 
+
+* **Decorators:** Contains [Python decorators](https://wiki.python.org/moin/PythonDecorators), which are applied to wrap methods with re-occurring functionality.
+  * `check_admin`: Checks if the user that has called the method is an administrator of the given project and therefore eligible to alter the project.
+  * `handle_error`: Handle exceptions that occurred during interaction with the platform and displays the corresponding error messages.
 
 ### AJAX API 
 
