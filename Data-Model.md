@@ -105,7 +105,8 @@ Defines data types and expected values of the Field of a *FeatureType*. *Field* 
 Field name          | Type           | Description
 --------------------|----------------|------------
 id                  |  integer       |  A unique identifier for a field.    
-name                |  varchar(100)  |  The name of the field.   
+name                |  varchar(100)  |  The name of the field.
+key                 | varchar(30)    | A key for the field, consisting of alphanumerical values. This key will the key of the key-value pairs stored with an observation in the `hstore`. Also the key will identify the field in API responses. 
 description         |  text          |  The detailed description of the nature of the field.    
 status              |  integer       |  The status of the Field. Must be one of `0` - Active or `1` - Inactive. A field cannot be deleted as existing Features may rely on its definition. A Retired status indicates that the Field is not visible from the list of available Fields in a FeatureType.   
 required            |  Boolean       |  Indicates whether the field is required, i.e. a user has to provide a value for the field when adding a new Observation.   
