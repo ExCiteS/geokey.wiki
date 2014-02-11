@@ -9,6 +9,7 @@ Welcome to the Open Community Maps Wiki.
 
 ## Developer Guide
 
+* [[Basics]]
 * [[Data Model]]
 * [[System architecture]]
 * [[Ajax API]]
