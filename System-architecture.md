@@ -1,6 +1,6 @@
 The system consists of several layers, each addressing different tasks. The core is the [backend](#backend), which includes the model and authorisation functionality.
 
-On the of the backend, specific applications can be built to address certain use cases and to provide access to information stored on the platform. Currently, there a three applications available that utilise the backend: 
+On top of the backend, specific applications can be built to address certain use cases and to provide access to information stored on the platform. Currently, there a three applications available that utilise the backend: 
 
 * Web-based administration to set up the platform and its projects, etc.
 * AJAX is utilised the web-based administration to edit information on projects, etc.
