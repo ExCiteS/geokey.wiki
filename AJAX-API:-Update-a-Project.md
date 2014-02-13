@@ -42,7 +42,7 @@ Code  |  Reason
     "id": 26,
     "status": 0, 
     "name": "Public Project", 
-    "description": "Test description" 
+    "description": "Test description", 
     "creator": {
       "id": 31,
       "username": "eric", 
@@ -58,7 +58,7 @@ Code  |  Reason
       "name": "Administrators", 
       "users": [
         {
-           "id": 12
+           "id": 12,
            "username": "george", 
            "first_name": "George", 
            "last_name": "Best", 
