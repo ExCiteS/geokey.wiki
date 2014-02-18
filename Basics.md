@@ -1,6 +1,6 @@
 ## Coding conventions
 
-* We use 4-spaced tabs for indentation
+* We adhere to [PEP 8 code style recommendations](http://www.python.org/dev/peps/pep-0008/)
 
 ## Migrating the database
 
