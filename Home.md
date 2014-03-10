@@ -18,13 +18,13 @@ Welcome to the Open Community Maps Wiki.
     * [[Delete a project]]
     * [[Add a user to user group]]
     * [[Remove user from a user group]]
-  * Feature types
-    * [Update a feature type](wiki/AJAX-API%3A-Update-a-FeatureType)
-    * [Update a field](wiki/AJAX-API%3A-Update-a-Field)
-    * [Add a lookup value to a field](wiki/AJAX-API%3A-Add-a-lookup-value-to-a-field)
-    * [Remove a lookup value from a field](wiki/AJAX-API%3A-Remove-a-lookup-value-from-a-field)
+  * Observation types
+    * [[Update an observation type]]
+    * [[Update a field]]
+    * [[Add a lookup value to a field]]
+    * [[Remove a lookup value from a field]]
   * Views
-    * [Update a view](AJAX-API%3A-Update-a-view)
-    * [Delete a view](AJAX-API%3A-Delete-a-view)
-    * [Add user to user group](AJAX-API%3A-Add-user-to-user-group-in-view)
-    * [Remove user from a user group ](AJAX-API%3A-Remove-user-from-a-user-group-in-view)
+    * [[Update a view]]
+    * [[Delete a view]]
+    * [[Add user to a view user group]]
+    * [[Remove user from a view user group]]
