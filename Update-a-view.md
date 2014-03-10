@@ -27,6 +27,8 @@ Code  |  Reason
 
 #### Example response:
 
+A minified [[View API Response]] object, not containing user groups. 
+
 ````````````````````````````
 {
   "view": {
