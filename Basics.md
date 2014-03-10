@@ -8,5 +8,5 @@ If you changed the model you need to update the database. As of version 1.6 Djan
 
 Follow these steps to migrate the database:
 
-1. Create the migration file for the app backend: `python manage.py schemamigration backend --auto`
-2. Run the migration: `python manage.py migrate backend`
+1. Create the migration file for the app backend: `python manage.py schemamigration [appname] --auto`
+2. Run the migration: `python manage.py migrate [appname]`
