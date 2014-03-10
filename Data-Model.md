@@ -6,7 +6,7 @@ Each mapped perception or measurement consists of a [location]() and an [observa
 
 Each observation has an [observation type](#observationtype) that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](#field). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](#textfield), [NumericField](#numericfield),  [DateTimeField](#datetimefield), [TrueFalseField](#truefalsefield) and [LookupField](#lookupfield). A LookupField additionally is assigned an arbitrary number of [LookupValues](#lookupvalue). Observation types are used to validate user inputs and to create forms for user interfaces. 
 
-Data is accessed through [views](), which are subsets of all observations that were contributed to a project. A view is defined as a query set that filters available observations for certain attribute values. A number of [ViewGroups]() is assigned to a view granting its users access to the subset of observations.
+Data is accessed through [views](#view), which are subsets of all observations that were contributed to a project. A view is defined as a query set that filters available observations for certain attribute values. A number of [ViewGroups](#viewgroup) is assigned to a view granting its users access to the subset of observations.
 
 In the following sections the model entities and their properties are discusses in detail. The model entities are grouped according to their apps.
 
@@ -98,7 +98,30 @@ id                  |  integer       |  A unique identifier for a LookupValue
 value               |  varchar(100)  |  The value of the Lookup.   
 field               |  [LookupField](#lookupfield)   |  A reference to the LookupField. 
 
+## dataviews
+
+### View
+
+Field name  | Type          | Description
+------------|---------------|------------
+id          |  integer      |  A unique identifier for the view.    
+name        |  varchar(100) |  The name of the View.   
+description |  text         |  The detailed description of the nature of the Observation.    
+project     |  [Project](#project)      |  Reference to the parent Project of the View.   
+status      |  char(20)      |  The status of the view. Must be one of `active` or `deleted`.   
+creator     |  [User](Data-Model#user)         |  Reference to the User who created the View.   
+created_at  |  Timestamp    |  Date and time, when the View was created.
+
+### ViewGroup
+
+Field name | Type         | Description
+-----------|--------------|------------
+id         | integer      | A unique identifier for the view group.
+name        | varchar(100) |  The name of the view group.   
+description | text         |  The detailed description of the nature of the view group. 
+can_edit   | boolean      | If `True` the members of this group are permitted to edit existing Features and Observations of the View. 
+can_read   | boolean      | If `True` the members of this group are permitted to access the data and download in machine readable formats — such as JSON, XML or CSV.
+can_view   | boolean      | If `True` the members of this group are permitted to access pre-rendered maps of the data through a web-compliant image format (e.g.; PNG, JPEG)  — for instance using a tile map service.
+view       | [View](#view) | Reference to the view the group is assigned to.
+
 ## contributions
-
-
-## views
