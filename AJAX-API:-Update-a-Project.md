@@ -29,7 +29,9 @@ Code  |  Reason
  403  |  The user that has been identified with the request is not member of the administrators group and therefore not allowed to update the project.   
  404  |  The project identified by the given ID could not be found in the database or the project has been deleted.
 
-#### Example response:
+#### Response:
+
+A [[Project API response]] not containing the users of the project user groups.
 
 ````````````````````````````
 {
