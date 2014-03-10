@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/{project_id}/featuretypes/{featuretype_id}/fields/{field_id}`
+* API endpoint: `/ajax/projects/:project_id/observationtypes/:observationtype_id/fields/:field_id`
 * HTTP method: `PUT`
 * Authorisation: Required
 
@@ -7,7 +7,7 @@
 Parameter      | Type      | Description
 ---------------|-----------|--------------------------------------
 project_id     | integer   | The unique identifier for a project.
-featuretype_id | integer   | The unique identifier for a feature type.
+observationtype_id | integer   | The unique identifier for a feature type.
 field_id       | integer   | The unique identifier for a field.
 
 #### Request body parameters 
