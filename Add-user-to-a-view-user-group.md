@@ -25,37 +25,31 @@ Code  |  Reason
  403  |  The user that has been identified with the request is not member of the project's administrators group and therefore not allowed to add users to the user group of the view.   
  404  |  The project identified by project_id was not found in the database or has been deleted. <br> The view identified by view_id was not found in the database or is not assigned to the project. <br> The user group identified by group_id was not found in the database or is not assigned to the view.
 
-#### Example respones
+#### Example response
 
 ````````````````````````````
 {
-  "usergroup": {
-    "id": 363, 
-    "name": "User group name",
-    "description": "User group description",
-    "can_view": true, 
-    "can_read": false, 
-    "can_edit": false, 
-    "users": [
-      {
-        "username": "peter", 
-        "first_name": "peter", 
-        "last_name": "schmeichel", 
-        "email": "peter@schmeichel.dk", 
-        "id": 438
-      }, 
-      {
-        "username": "carlos", 
-        "first_name": "carlos", 
-        "last_name": "valderama", 
-        "email": "carlos@valderama.de", 
-        "id": 437
-      }
-    ], 
-    "view": {
-      "id": 73,
-      "name": "Feature type"
+  "id": 363, 
+  "name": "User group name",
+  "description": "User group description",
+  "can_view": true, 
+  "can_read": false, 
+  "can_edit": false, 
+  "users": [
+    {
+      "username": "peter", 
+      "first_name": "peter", 
+      "last_name": "schmeichel", 
+      "email": "peter@schmeichel.dk", 
+      "id": 438
+    }, 
+    {
+      "username": "carlos", 
+      "first_name": "carlos", 
+      "last_name": "valderama", 
+      "email": "carlos@valderama.de", 
+      "id": 437
     }
-  }
+  ]
 }
 ````````````````````````````
