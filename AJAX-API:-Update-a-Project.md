@@ -18,20 +18,14 @@ Parameter   | Type      | Description
 description |  String   |  The detailed description of the nature of the project.    
 status      |  Int      |  Must be one of: `0` – Active, `1` – Inactive   
 isprivate   |  Boolean  |  `true` – If project shall be private, `false` – If project shall be public   
-everyonecontributes     |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.    
- 
-#### Response fields
-
-Parameter   | Type      | Description
-------------|-----------|--------------------------------------
-project     | Object    | The updated [project object](Response-Object%3A-Project).
+everyonecontributes     |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.
 
 #### Response codes
 
 Code  |  Reason
 ------|-----------------------------------------
  200  |  The project has been updated successfully.   
- 400  |  The project has been updated successfully.   
+ 400  |  The information provided with the request is invalid. The update has not been saved to the data base. 
  403  |  The user that has been identified with the request is not member of the administrators group and therefore not allowed to update the project.   
  404  |  The project identified by the given ID could not be found in the database or the project has been deleted.
 
@@ -39,45 +33,27 @@ Code  |  Reason
 
 ````````````````````````````
 {
-  "project": {
-    "id": 26,
-    "status": 0, 
-    "name": "Public Project", 
-    "description": "Test description", 
-    "creator": {
-      "id": 31,
-      "username": "eric", 
-      "first_name": "Eric", 
-      "last_name": "Cantona", 
-      "email": "eric@cantona.fr"
-    }, 
-    "created_at": "2014-01-14T14:05:51.349Z", 
-    "isprivate": false,
-    "everyonecontributes": true, 
-    "admins": {
-      "id": 17, 
-      "name": "Administrators", 
-      "users": [
-        {
-           "id": 12,
-           "username": "george", 
-           "first_name": "George", 
-           "last_name": "Best", 
-           "email": "eric@best.uk"
-        }, {
-          "id": 11,
-          "username": "eric", 
-          "first_name": "Eric", 
-          "last_name": "Cantona", 
-          "email": "eric@cantona.fr"
-        }
-      ]
-    }, 
-    "contributors": {
-      "id": 18, 
-      "name": "Contributors", 
-      "users": []
-    }
+  "id": 26,
+  "status": "active", 
+  "name": "The project name", 
+  "description": "A project description", 
+  "creator": {
+    "id": 31,
+    "username": "eric", 
+    "first_name": "Eric", 
+    "last_name": "Cantona", 
+    "email": "eric@cantona.fr"
+  }, 
+  "created_at": "2014-01-14T14:05:51.349Z", 
+  "isprivate": false,
+  "everyonecontributes": true, 
+  "admins": {
+    "id": 17, 
+    "name": "Administrators"
+  }, 
+  "contributors": {
+    "id": 18, 
+    "name": "Contributors"
   }
 }
 ````````````````````````````
