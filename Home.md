@@ -28,7 +28,3 @@ Welcome to the Open Community Maps Wiki.
     * [Delete a view](AJAX-API%3A-Delete-a-view)
     * [Add user to user group](AJAX-API%3A-Add-user-to-user-group-in-view)
     * [Remove user from a user group ](AJAX-API%3A-Remove-user-from-a-user-group-in-view)
-* [[Public API for third-party applications]]
-  * Projects
-    * [Get a list of all projects](wiki/Public-API%3A-Get-a-list-of-all-projects)
-    * [Get a single project](wiki/Public-API%3A-Get-a-single-project)
