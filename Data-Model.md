@@ -4,7 +4,7 @@ Participatory mapping activities are organised into [projects](#project). Each p
 
 Each mapped perception or measurement consists of a [location]() and an [observation]() with a number of attributes describing the perception or measurement. In order to allow for time series measurements or a continuous series of perception mappings at a single location, the location and observation are separate entities in the data model. Users can further add [comments]() to observations and reply to comments.
 
-Each observation has an [observation type]() that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](), [NumericField](),  [DateTimeField](), [TrueFalseField]() and [LookupField](). A LookupField additionally is assigned an arbitrary number of [LookupValues](). Observation types are used to validate user inputs and to create forms for user interfaces. 
+Each observation has an [observation type](#observationtype) that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](), [NumericField](),  [DateTimeField](), [TrueFalseField]() and [LookupField](). A LookupField additionally is assigned an arbitrary number of [LookupValues](). Observation types are used to validate user inputs and to create forms for user interfaces. 
 
 Data is accessed through [views](), which are subsets of all observations that were contributed to a project. A view is defined as a query set that filters available observations for certain attribute values. A number of [ViewGroups]() is assigned to a view granting its users access to the subset of observations.
 
@@ -41,13 +41,11 @@ users               | [User](#user)           | A set of users that are members 
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
-id                  | integer                 | A unique identifier for a feature type. 
-name                | varchar(100)            | The name of the feature type.
-description         | text                    | The detailed description of the nature of the feature type. 
-status              | integer                 | The status of the feature type. Must be one of `1` - Active or `2` - Inactive. A FeatureType cannot be deleted as existing features may rely on its definition. The Incative status indicates that the FeatureType is not visible from the list of available feature types in a project.
-creator             | [User](Data-Model#user) | Reference to the User who created the project.
-created_at          | DateTime                | Date and time, when the project was created.
-project             | [Project](Data-Model#project)  | Reference to the Project this FeatureType is assigned.
+id                  | integer                 | A unique identifier for a observation type. 
+name                | varchar(100)            | The name of the observation type.
+description         | text                    | The detailed description of the nature of the observation type. 
+status              | integer                 | The status of the feature type. Must be one of `active` or `inactive`.
+project             | [project](#project)  | Reference to the project this observation type is assigned to.
 
 ### field
 
