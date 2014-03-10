@@ -59,6 +59,45 @@ status              |  integer       | The status of the Field. Must be one of `
 required            |  Boolean       | Indicates whether the field is required, i.e. a user has to provide a value for the field when adding a new observation.   
 observationtype     | [ObservationType](#observationtype)   |  Reference to the FeatureType in which the Field is used. 
 
+#### TextField
+
+**No additional properties to [Field](Data-Model#field).**
+
+#### NumericField
+
+Defines a field for numeric input.
+
+Field name          | Type           | Description
+--------------------|----------------|------------
+minval              |  float         |  Optional. Minimum value for the input.   
+maxval              |  float         |  Optional. Maximum value for the input.
+
+#### DateTimeField
+
+Defines a field for date and time input.
+
+**No additional properties to [Field](Data-Model#field).**
+
+#### TrueFalseField
+
+**No additional properties to [Field](Data-Model#field).**
+
+#### LookupField
+
+**No additional properties to [Field](Data-Model#field).**
+
+#### LookupValue
+
+Defines a single accepted value for a LookupField.
+
+**Properties**
+
+Field name          | Type           | Description
+--------------------|----------------|------------
+id                  |  integer       |  A unique identifier for a LookupValue   
+value               |  varchar(100)  |  The value of the Lookup.   
+field               |  [LookupField](#lookupfield)   |  A reference to the LookupField. 
+
 ## contributions
 
 
