@@ -16,7 +16,7 @@ All parameters are optional. If an parameter is not provided the respective para
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 description |  String   |  The detailed description of the nature of the project.    
-status      |  Int      |  Must be one of: `0` – Active, `1` – Inactive   
+status      |  integer  |  Must be one of: `active`, `inactive`
 isprivate   |  Boolean  |  `true` – If project shall be private, `false` – If project shall be public   
 everyonecontributes     |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.
 
