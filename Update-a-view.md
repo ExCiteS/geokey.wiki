@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/{project_id}/views/{view_id}`
+* API endpoint: `/ajax/projects/:project_id/views/:view_id`
 * HTTP method: `PUT`
 * Authorisation: Required
 
@@ -19,10 +19,6 @@ description |  String   |  The detailed description of the nature of the view.
  
 #### Response fields
 
-Parameter   | Type      | Description
-------------|-----------|--------------------------------------
-view        | Object    | The updated [view object](Response-Object%3A-View).
-
 Code  |  Reason
 ------|-----------------------------------------
  200  |  The view has been updated successfully.   
@@ -35,8 +31,8 @@ Code  |  Reason
 {
   "view": {
     "id": 66, 
-    "name": "Feature type", 
-    "description": "new description",
+    "name": "View name", 
+    "description": "View description",
     "status": 0, 
     "created_at": "2014-01-23T12:30:48.231Z", 
     "creator": {
@@ -45,15 +41,7 @@ Code  |  Reason
       "first_name": "Eric", 
       "last_name": "Cantona", 
       "email": "eric@cantona.fr"
-    }, 
-    "featuretype": {
-      "id": 66,
-      "name": "Feature type"
-    },
-    "project": {
-      "id": 131,
-      "name": "Project"
-    }, 
+    }
   }
 }
 ````````````````````````````
