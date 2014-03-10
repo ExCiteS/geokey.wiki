@@ -6,7 +6,7 @@ Each mapped perception or measurement consists of a [location]() and an [observa
 
 Each observation has an [observation type]() that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](), [NumericField](),  [DateTimeField](), [TrueFalseField]() and [LookupField](). A LookupField additionally is assigned an arbitrary number of [LookupValues](). Observation types are used to validate user inputs and to create forms for user interfaces. 
 
-Data is accessed through [views](), which are subsets of all observations that were contributed to a project. A view is defined as a query set that filters available observations for certain attribute values. A number if [ViewGroups]() is assigned to a view granting its users access to the subset of observations.
+Data is accessed through [views](), which are subsets of all observations that were contributed to a project. A view is defined as a query set that filters available observations for certain attribute values. A number of [ViewGroups]() is assigned to a view granting its users access to the subset of observations.
 
 Users can further add Comments to both Features and Observations and reply to comments.
 
