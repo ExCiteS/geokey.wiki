@@ -2,7 +2,7 @@
 
 Participatory mapping activities are organised into [projects](#project). Each project has a different objective and geographic extent. Users who are members of a project contribute perceptions or measurements of their environment to a project. A project has two [user groups](#usergroup): Administrators and contributors.
 
-Each mapped perception or measurement consists of a [location]() and an [observation]() with a number of attributes describing the perception or measurement. In order to allow for time series measurements or a continuous series of perception mappings at a single location, the location and observation are separate entities in the data model. Users can further add [comments]() to observations and reply to comments.
+Each mapped perception or measurement consists of a [location](#location) and an [observation](#observation) with a number of attributes describing the perception or measurement. In order to allow for time series measurements or a continuous series of perception mappings at a single location, the location and observation are separate entities in the data model. Users can further add [comments](#comment) to observations and reply to comments.
 
 Each observation has an [observation type](#observationtype) that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](#field). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](#textfield), [NumericField](#numericfield),  [DateTimeField](#datetimefield), [TrueFalseField](#truefalsefield) and [LookupField](#lookupfield). A LookupField additionally is assigned an arbitrary number of [LookupValues](#lookupvalue). Observation types are used to validate user inputs and to create forms for user interfaces. 
 
@@ -125,3 +125,40 @@ can_view   | boolean      | If `True` the members of this group are permitted to
 view       | [View](#view) | Reference to the view the group is assigned to.
 
 ## contributions
+
+### Location
+
+Field name   | Type           | Description
+-------------|----------------|------------
+id           |  integer       | A unique identifier for the location.
+name         |  varchar(100)  | The name of the location.   
+description  |  text          | The detailed description of the nature of the location.
+geometry     |  Geometry      | The geographic representation of the locationMust be set in ESPG:4326.   
+project      | [Project](#project)       |  Reference to the Project to which the location has been contributed to.   
+status       |  char(20)       |  The status of the location. Must be one of `active`, `inactive`, `review`.
+creator      |  [User](#user)          |  Reference to the User who created the Feature.   
+created_at   |  Timestamp     |  Date and time, when the Feature was created. 
+
+### Observation
+
+Field name | Type         | Description
+-----------|--------------|------------
+id         |  integer     |  A unique identifier for a Observation.    
+data       |  Dictionary  |  Key-value-pairs characterising the Observation. Mandatory keys and allowed data type and value ranges are defined through the FeatureType of the parent Feature.   
+feature    |  [Location](#location) |  Reference to the Location of the Observation.   
+observationtype | [ObservationType](#observationtype) | The observationtype against which the observation is validated. 
+status     |  char(20)    |  The status of the observation. Must be one of `active`, `inactive`, `review`, `deleted`.
+creator    |  [User](Data-Model#user)        |  Reference to the User who created the Feature.   
+created_at |  Timestamp   |  Date and time, when the Feature was created.
+
+### Comment
+
+Field name | Type         | Description
+-----------|--------------|------------
+id         | integer     |  A unique identifier for a Comment.    
+text       | text        |  The content of the Comment.   
+respondsto | [Comment](#comment)     |  Optional. Reference to the original Comment of this Comment is a response to another one.    
+commentto  | [Observation](#observation)  |  Reference to either the Feature or the Observation to which the Comment is related.   
+status     |  Boolean     |  The status of the project. Must be one of Active or Deleted.   
+creator    |  [User](#user)        |  Reference to the User who created the Feature.   
+created_at |  Timestamp   |  Date and time, when the Feature was created.   
