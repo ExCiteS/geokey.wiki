@@ -38,6 +38,6 @@ A [[Observation Type API Response]] object not containing fields of the observat
   "id": 17, 
   "name": "Trash bins", 
   "description": "Trash bins around Warren Street Station",
-  "status": "active", 
+  "status": "active" 
 }
 ````````````````````````````
