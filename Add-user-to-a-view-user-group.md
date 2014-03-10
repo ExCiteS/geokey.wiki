@@ -27,6 +27,8 @@ Code  |  Reason
 
 #### Example response
 
+A [[View UserGroup API Response]] object
+
 ````````````````````````````
 {
   "id": 363, 
