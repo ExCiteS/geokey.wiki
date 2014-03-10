@@ -35,7 +35,7 @@ A minified [[View API Response]] object, not containing user groups.
     "id": 66, 
     "name": "View name", 
     "description": "View description",
-    "status": 0, 
+    "status": "active", 
     "created_at": "2014-01-23T12:30:48.231Z", 
     "creator": {
       "id": 391,
