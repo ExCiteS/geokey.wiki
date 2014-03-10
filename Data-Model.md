@@ -57,7 +57,7 @@ key                 | varchar(30)    | A key for the field, consisting of alphan
 description         |  text          | The detailed description of the nature of the field.    
 status              |  integer       | The status of the Field. Must be one of `active` or `inactive`.
 required            |  Boolean       | Indicates whether the field is required, i.e. a user has to provide a value for the field when adding a new observation.   
-observationtype     | [ObservationType](l#observationtype)   |  Reference to the FeatureType in which the Field is used. 
+observationtype     | [ObservationType](#observationtype)   |  Reference to the FeatureType in which the Field is used. 
 
 ## contributions
 
