@@ -11,7 +11,7 @@ Welcome to the Open Community Maps Wiki.
 
 * [[Basics]]
 * [[Data Model]]
-* [[System architecture]]
+* [[Platform Code Structure]]
 * [[Ajax API]]
   * Projects
     * [Update a project](wiki/AJAX-API%3A-Update-a-Project)
