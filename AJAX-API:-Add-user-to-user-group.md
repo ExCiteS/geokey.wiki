@@ -28,6 +28,8 @@ Code  |  Reason
 
 #### Response
 
+A [[UserGroup API Response]] object.
+
 ````````````````````````````
 {
   "id": 17, 
