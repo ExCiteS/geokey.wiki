@@ -13,9 +13,9 @@ fields      | Array     | An Array of [field objects](Response-Object%3A-Field).
 ````````````````````````````
 {
   "id": 17, 
-  "name": "Feature type", 
-  "description": "new description",
-  "status": 0, 
+  "name": "Trash bins", 
+  "description": "Trash bins around Warren Street Station",
+  "status": "active",
   "fields": [
     {
       "id": 34, 
