@@ -86,7 +86,7 @@ Defines a field for date and time input.
 
 **No additional properties to [Field](Data-Model#field).**
 
-#### LookupValue
+### LookupValue
 
 Defines a single accepted value for a LookupField.
 
