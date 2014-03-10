@@ -16,8 +16,8 @@ Welcome to the Open Community Maps Wiki.
   * Projects
     * [[Update a project]]
     * [[Delete a project]]
-    * [[Add a user to a usergroup]]
-    * [[Remove a user from a usergroup]]
+    * [[Add a user to a user group]]
+    * [[Remove user from a user group]]
   * Feature types
     * [Update a feature type](wiki/AJAX-API%3A-Update-a-FeatureType)
     * [Update a field](wiki/AJAX-API%3A-Update-a-Field)
