@@ -17,7 +17,7 @@ lookupvalues | Array     | Optional, only available if the field is of type Look
   "name": "Lookup field",
   "description": "Lookup field description", 
   "required": false, 
-  "status": 0, 
+  "status": "active", 
   "lookupvalues": [
     {
       "status": 0, 
