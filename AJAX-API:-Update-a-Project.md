@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/{project_id}`
+* API endpoint: `/ajax/projects/:project_id`
 * HTTP method: `PUT`
 * Authorisation: Required
 
@@ -31,7 +31,8 @@ project     | Object    | The updated [project object](Response-Object%3A-Projec
 Code  |  Reason
 ------|-----------------------------------------
  200  |  The project has been updated successfully.   
- 401  |  The user that has been identified with the request is not member of the administrators group and therefore not allowed to update the project.   
+ 400  |  The project has been updated successfully.   
+ 403  |  The user that has been identified with the request is not member of the administrators group and therefore not allowed to update the project.   
  404  |  The project identified by the given ID could not be found in the database or the project has been deleted.
 
 #### Example response:
