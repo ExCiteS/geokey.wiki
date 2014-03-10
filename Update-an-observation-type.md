@@ -29,15 +29,17 @@ Code  |  Reason
 403   | The user that has been identified with the request is not member of the project's administrators group and therefore not allowed to update the feature type.
 404   | The project identified by project_id was not found in the database or has been deleted. <br> The feature type identified by featuretype_id was not found in the database or is not assigned to the project.
 
-#### Example response
+#### Response
+
+A [[Observation Type API Response]] object
 
 ````````````````````````````
 { 
   "featuretype": {
     "id": 17, 
-    "name": "Feature type", 
-    "description": "new description",
-    "status": 0, 
+    "name": "Trash bins", 
+    "description": "Trash bins around Warren Street Station",
+    "status": "active", 
     "fields": [
       {
         "id": 34, 
