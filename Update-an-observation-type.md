@@ -24,7 +24,7 @@ status      |  String   |  Must be one of: `active`, `inactive`
 
 Code  |  Reason
 ------|-----------------------------------------
-200   | The feature type has been updated successfully.
+201   | The observatiom type has been updated successfully.
 400   | The values that were provided for the parameters are invalid; e.g., an invalid status code has been provided. 
 403   | The user that has been identified with the request is not member of the project's administrators group and therefore not allowed to update the feature type.
 404   | The project identified by project_id was not found in the database or has been deleted. <br> The feature type identified by featuretype_id was not found in the database or is not assigned to the project.
