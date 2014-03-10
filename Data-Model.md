@@ -4,7 +4,7 @@ Participatory mapping activities are organised into [projects](#project). Each p
 
 Each mapped perception or measurement consists of a [location]() and an [observation]() with a number of attributes describing the perception or measurement. In order to allow for time series measurements or a continuous series of perception mappings at a single location, the location and observation are separate entities in the data model. Users can further add [comments]() to observations and reply to comments.
 
-Each observation has an [observation type](#observationtype) that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](), [NumericField](),  [DateTimeField](), [TrueFalseField]() and [LookupField](). A LookupField additionally is assigned an arbitrary number of [LookupValues](). Observation types are used to validate user inputs and to create forms for user interfaces. 
+Each observation has an [observation type](#observationtype) that describes which information the contributor is expected to provide with an observation of that observation type. Each observation type has a number of [fields](#field). For each field expected data types, accepted values and obligatoriness must be stated. Field itself is an abstract entity and is instantiated by [TextField](#textfield), [NumericField](#numericfield),  [DateTimeField](#datetimefield), [TrueFalseField](#truefalsefield) and [LookupField](#lookupfield). A LookupField additionally is assigned an arbitrary number of [LookupValues](#lookupvalue). Observation types are used to validate user inputs and to create forms for user interfaces. 
 
 Data is accessed through [views](), which are subsets of all observations that were contributed to a project. A view is defined as a query set that filters available observations for certain attribute values. A number of [ViewGroups]() is assigned to a view granting its users access to the subset of observations.
 
@@ -12,7 +12,7 @@ In the following sections the model entities and their properties are discusses 
 
 ## projects
 
-### project
+### Project
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
@@ -27,7 +27,7 @@ created_at          | DateTime                | Date and time, when the project 
 admins              | [UserGroup](#usergroup) | The administrators user group.
 contributors        | [UserGroup](#usergroup) | The contributors user group.
 
-### usergroup
+### UserGroup
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
@@ -37,7 +37,7 @@ users               | [User](#user)           | A set of users that are members 
 
 ## observationtypes
 
-### observationtype
+### ObservationType
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
@@ -45,9 +45,19 @@ id                  | integer                 | A unique identifier for a observ
 name                | varchar(100)            | The name of the observation type.
 description         | text                    | The detailed description of the nature of the observation type. 
 status              | integer                 | The status of the feature type. Must be one of `active` or `inactive`.
-project             | [project](#project)  | Reference to the project this observation type is assigned to.
+project             | [Project](#project)  | Reference to the project this observation type is assigned to.
 
-### field
+### Field
+
+Field name          | Type           | Description
+--------------------|----------------|------------
+id                  | integer        | A unique identifier for a field.    
+name                | varchar(100)   | The name of the field.
+key                 | varchar(30)    | A key for the field, consisting of alphanumerical values. This key will the key of the key-value pairs stored with an observation in the `hstore`. Also the key will identify the field in API responses. 
+description         |  text          | The detailed description of the nature of the field.    
+status              |  integer       | The status of the Field. Must be one of `active` or `inactive`.
+required            |  Boolean       | Indicates whether the field is required, i.e. a user has to provide a value for the field when adding a new observation.   
+observationtype     | [ObservationType](l#observationtype)   |  Reference to the FeatureType in which the Field is used. 
 
 ## contributions
 
