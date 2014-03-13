@@ -9,7 +9,7 @@ created_at  |  Timestamp |  Date and time, when the project was created.
 status      |  Integer   |  `active` or `inactive`
 isprivate   |  Boolean   |  `true` – If project shall be private, `false` – If project shall be public   
 everyonecontributes      |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.
-view        | Array      | A list of [[View API Response]] objects assigned to this project.
+views       | Array      | A list of [[View API Response]] objects assigned to this project.
 
 #### Example
 
