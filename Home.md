@@ -12,19 +12,26 @@ Welcome to the Open Community Maps Wiki.
 * [[Basics]]
 * [[Data Model]]
 * [[Platform Code Structure]]
-* [[Ajax API]]
-  * Projects
-    * [[Update a project]]
-    * [[Delete a project]]
-    * [[Add a user to user group]]
-    * [[Remove user from a user group]]
-  * Observation types
-    * [[Update an observation type]]
-    * [[Update a field]]
-    * [[Add a lookup value to a field]]
-    * [[Remove a lookup value from a field]]
-  * Views
-    * [[Update a view]]
-    * [[Delete a view]]
-    * [[Add user to a view user group]]
-    * [[Remove user from a view user group]]
+
+### AJAX API
+* Projects
+  * [[Update a project]]
+  * [[Delete a project]]
+  * [[Add a user to user group]]
+  * [[Remove user from a user group]]
+* Observation types
+  * [[Update an observation type]]
+  * [[Update a field]]
+  * [[Add a lookup value to a field]]
+  * [[Remove a lookup value from a field]]
+* Views
+  * [[Update a view]]
+  * [[Delete a view]]
+  * [[Add user to a view user group]]
+  * [[Remove user from a view user group]]
+
+### Public API
+
+* Projects
+  * [[Get a list of all projects]]
+  * [[Get a single project]]
