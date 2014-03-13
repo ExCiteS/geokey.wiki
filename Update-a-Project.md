@@ -39,23 +39,17 @@ A [[Project API response]] not containing the users of the project user groups.
   "status": "active", 
   "name": "The project name", 
   "description": "A project description", 
-  "creator": {
-    "id": 31,
-    "username": "eric", 
-    "first_name": "Eric", 
-    "last_name": "Cantona", 
-    "email": "eric@cantona.fr"
-  }, 
   "created_at": "2014-01-14T14:05:51.349Z", 
   "isprivate": false,
   "everyonecontributes": true, 
-  "admins": {
-    "id": 17, 
-    "name": "Administrators"
-  }, 
-  "contributors": {
-    "id": 18, 
-    "name": "Contributors"
-  }
+  "views": [
+    {
+      "id": 3,
+      "name": "View name",
+      "description": "View description",
+      "status": "active"
+      "created_at": "2014-03-13T15:42:31.982Z"
+    }
+  ]
 }
 ````````````````````````````
