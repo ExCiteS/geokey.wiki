@@ -9,7 +9,7 @@ id              | integer    |  A unique identifier for the observation type.
 status          | String     | The status of the observation can be either `active` or `review`.
 version         | integer    | The current update iteration of the observation.
 created_at      | DateTime   | Date when the observation has been created of last updated. 
-observationtype | Object     | An [[Observation Type API Response]] object
+observationtype | integer    | The unique identifier of the observation type used with this contribution.
 location        | Object     | An [[Location API response]] object, without geometry.
 
 The properties object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
