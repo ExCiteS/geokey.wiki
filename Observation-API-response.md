@@ -12,6 +12,8 @@ created_at      | DateTime   | Date when the observation has been created of las
 observationtype | Object     | An [[Observation Type API Response]] object
 location        | Object     | An [[Location API response]] object, without geometry.
 
+The properties object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
+
 #### Example
 
 ````````````````````````````
