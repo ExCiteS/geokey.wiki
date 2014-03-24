@@ -37,3 +37,4 @@ Welcome to the Open Community Maps Wiki.
   * [[Get a single project]]
 * Contributions
   * [[Add a new contribution]]
+  * [[Update a contribution]]
