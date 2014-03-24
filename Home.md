@@ -38,3 +38,4 @@ Welcome to the Open Community Maps Wiki.
 * Contributions
   * [[Add a new contribution]]
   * [[Update a contribution]]
+  * [[Delete a contribution]]
