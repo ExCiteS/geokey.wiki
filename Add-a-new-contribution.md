@@ -27,6 +27,7 @@ A [[Observation API response]] object.
 
 ````````````````````````````
 {
+    "type": "Feature",
     "geometry": {
         "type": "Point",
         "coordinates": [
@@ -34,18 +35,19 @@ A [[Observation API response]] object.
             51.52439200896907
         ]
     },
-    "type": "Feature",
     "properties": {
+        "id": 15,
         "status": "active",
+        "version": 1,
+        "key_1": "value 1",
+        "key_2": 12,
+        "created_at": "2014-03-24T13:02:09.937Z",
         "observationtype": {
             "id": 27,
             "name": "observationtype 27",
             "description": "observationtype 27 description",
             "status": "active"
         },
-        "created_at": "2014-03-24T13:02:09.937Z",
-        "version": 1,
-        "key_1": "value 1",
         "location": {
             "id": 58,
             "name": "UCL",
@@ -54,9 +56,7 @@ A [[Observation API response]] object.
             "created_at": "2014-03-24T13:02:09.920Z",
             "private": true,
             "private_for_project": null
-        },
-        "key_2": 12,
-        "id": 15
+        }
     }
 }
 ````````````````````````````
