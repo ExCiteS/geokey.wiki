@@ -19,7 +19,7 @@ Code  |  Reason
 
 #### Response
 
-An array of [[Project API response]] objects.
+An array of minified [[Project API response]] objects.
 
 ```````````````````````````````
 [
@@ -27,19 +27,6 @@ An array of [[Project API response]] objects.
     "id": 26,
     "status": "active", 
     "name": "The project name", 
-    "description": "A project description", 
-    "created_at": "2014-01-14T14:05:51.349Z", 
-    "isprivate": false,
-    "everyonecontributes": true, 
-    "views": [
-      {
-        "id": 3,
-        "name": "View name",
-        "description": "View description",
-        "status": "active"
-        "created_at": "2014-03-13T15:42:31.982Z"
-      }
-    ]
-  }
+    "description": "A project description"
 ]
 ```````````````````````````````
