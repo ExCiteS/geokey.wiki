@@ -12,7 +12,7 @@ created_at      | DateTime   | Date when the observation has been created of las
 observationtype | integer    | The unique identifier of the observation type used with this contribution.
 location        | Object     | An [[Location API response]] object, without geometry.
 
-The properties object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
+The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
 
 #### Example
 
