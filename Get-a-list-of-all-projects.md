@@ -28,5 +28,6 @@ An array of minified [[Project API response]] objects.
     "status": "active", 
     "name": "The project name", 
     "description": "A project description"
+  }
 ]
 ```````````````````````````````
