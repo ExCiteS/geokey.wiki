@@ -35,3 +35,5 @@ Welcome to the Open Community Maps Wiki.
 * Projects
   * [[Get a list of all projects]]
   * [[Get a single project]]
+* Contributions
+  * [[Add a new contribution]]
