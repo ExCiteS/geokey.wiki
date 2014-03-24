@@ -1,35 +1,51 @@
-#### Reponse parameters
+#### Response parameters
 
-Parameter   | Type       | Description
-------------|------------|--------------------------------------
-id          |  integer   |  A unique identifier for a project.    
-name        |  String    |  The name of the project.   
-description |  String    |  Optional. The detailed description of the nature of the project.    
-created_at  |  Timestamp |  Date and time, when the project was created.   
-status      |  Integer   |  `active` or `inactive`
-isprivate   |  Boolean   |  `true` – If project shall be private, `false` – If project shall be public   
-everyonecontributes      |  Boolean  |  `true` – If every registered user of the platform is allowed to contribute data to the project. `false` – If only members of either the administrator or contributor group are allowed to contribute data to the project.
-views       | Array      | A list of [[View API Response]] objects assigned to this project.
+An observation response object is encoded in [GeoJSON](http://geojson.org/). The `properties` objects holds the following members
+
+
+Parameter       | Type       | Description
+----------------|------------|--------------------------------------
+id              | integer    |  A unique identifier for the observation type.    
+status          | String     | The status of the observation can be either `active` or `review`.
+version         | integer    | The current update iteration of the observation.
+created_at      | DateTime   | Date when the observation has been created of last updated. 
+observationtype | Object     | An [[Observation Type API Response]] object
+location        | Object     | An [Location API response]] object, without geometry.
 
 #### Example
 
 ````````````````````````````
 {
-  "id": 26,
-  "status": "active", 
-  "name": "The project name", 
-  "description": "A project description", 
-  "created_at": "2014-01-14T14:05:51.349Z", 
-  "isprivate": false,
-  "everyonecontributes": true, 
-  "views": [
-    {
-      "id": 3,
-      "name": "View name",
-      "description": "View description",
-      "status": "active"
-      "created_at": "2014-03-13T15:42:31.982Z"
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -0.134046077728271,
+            51.52439200896907
+        ]
+    },
+    "properties": {
+        "id": 15,
+        "status": "active",
+        "version": 1,
+        "created_at": "2014-03-24T13:02:09.937Z",
+        "key_1": "value 1",
+        "key_2": 12,
+        "observationtype": {
+            "id": 27,
+            "name": "observationtype 27",
+            "description": "observationtype 27 description",
+            "status": "active"
+        },
+        "location": {
+            "id": 58,
+            "name": "UCL",
+            "description": "UCL's main quad",
+            "status": "active",
+            "created_at": "2014-03-24T13:02:09.920Z",
+            "private": true,
+            "private_for_project": null
+        }
     }
-  ]
 }
 ````````````````````````````
