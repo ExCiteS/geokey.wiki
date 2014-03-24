@@ -39,9 +39,9 @@ A [[Observation API response]] object.
         "id": 15,
         "status": "active",
         "version": 1,
+        "created_at": "2014-03-24T13:02:09.937Z",
         "key_1": "value 1",
         "key_2": 12,
-        "created_at": "2014-03-24T13:02:09.937Z",
         "observationtype": {
             "id": 27,
             "name": "observationtype 27",
