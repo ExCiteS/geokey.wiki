@@ -10,7 +10,7 @@ status          | String     | The status of the observation can be either `acti
 version         | integer    | The current update iteration of the observation.
 created_at      | DateTime   | Date when the observation has been created of last updated. 
 observationtype | Object     | An [[Observation Type API Response]] object
-location        | Object     | An [Location API response]] object, without geometry.
+location        | Object     | An [[Location API response]] object, without geometry.
 
 #### Example
 
