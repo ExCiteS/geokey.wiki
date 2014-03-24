@@ -1,5 +1,5 @@
-* API endpoint: `/api/projects/:project_id`
-* HTTP method: `GET`
+* API endpoint: `/api/projects/:project_id/observations`
+* HTTP method: `POST`
 * Authorisation: OAtuth2
 
 #### Request URL parameters  
@@ -16,8 +16,9 @@ N/A
 
 Code  |  Reason
 ------|-----------------------------------------
- 200  |  The list of projects has been returned successfully.
- 403  |  The project is not public and the user that has been identified with the request is not member of the administrators or contributors group and therefore not allowed to access the project.
+ 201  | The observation has been saved successfully.
+ 400  | The request data is not valid. This can be due to:<br>
+ 403  | The user signed with request is not allowed to contribute to the project. 
  404  |  The project identified by the given ID could not be found in the database or the project has been deleted.
 
 #### Response
