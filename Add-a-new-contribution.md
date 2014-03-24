@@ -17,31 +17,46 @@ N/A
 Code  |  Reason
 ------|-----------------------------------------
  201  | The observation has been saved successfully.
- 400  | The request data is not valid. This can be due to:<br>
+ 400  | The request data is not valid. This can be due to one the following reasons:<br>An existing location has been provided for the observation that is private an may not be used for contributions to the given project or the location does not exist.<br>One or more attributes provided with the observation not valid according to the observation type definition.
  403  | The user signed with request is not allowed to contribute to the project. 
- 404  |  The project identified by the given ID could not be found in the database or the project has been deleted.
+ 404  | The project identified by the given `project_id` could not be found in the database or the project has been deleted.
 
 #### Response
 
-A [[Project API response]] object.
+A [[Observation API response]] object. 
 
 ````````````````````````````
 {
-  "id": 26,
-  "status": "active", 
-  "name": "The project name", 
-  "description": "A project description", 
-  "created_at": "2014-01-14T14:05:51.349Z", 
-  "isprivate": false,
-  "everyonecontributes": true, 
-  "views": [
-    {
-      "id": 3,
-      "name": "View name",
-      "description": "View description",
-      "status": "active"
-      "created_at": "2014-03-13T15:42:31.982Z"
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -0.134046077728271,
+            51.52439200896907
+        ]
+    },
+    "type": "Feature",
+    "properties": {
+        "status": "active",
+        "observationtype": {
+            "id": 27,
+            "name": "observationtype 27",
+            "description": "observationtype 27 description",
+            "status": "active"
+        },
+        "created_at": "2014-03-24T13:02:09.937Z",
+        "version": 1,
+        "key_1": "value 1",
+        "location": {
+            "id": 58,
+            "name": "UCL",
+            "description": "UCL's main quad",
+            "status": "active",
+            "created_at": "2014-03-24T13:02:09.920Z",
+            "private": true,
+            "private_for_project": null
+        },
+        "key_2": 12,
+        "id": 15
     }
-  ]
 }
 ````````````````````````````
