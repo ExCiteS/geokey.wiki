@@ -42,12 +42,7 @@ A [[Observation API response]] object.
         "created_at": "2014-03-24T13:02:09.937Z",
         "key_1": "value 1",
         "key_2": 12,
-        "observationtype": {
-            "id": 27,
-            "name": "observationtype 27",
-            "description": "observationtype 27 description",
-            "status": "active"
-        },
+        "observationtype": 27,
         "location": {
             "id": 58,
             "name": "UCL",
