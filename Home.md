@@ -39,3 +39,5 @@ Welcome to the Open Community Maps Wiki.
   * [[Add a new contribution]]
   * [[Update a contribution]]
   * [[Delete a contribution]]
+  * [[Get a list of locations for a project]]
+  * [[Update a location]]
