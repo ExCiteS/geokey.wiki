@@ -5,7 +5,6 @@ An observation response object is encoded in [GeoJSON](http://geojson.org/). The
 
 Parameter       | Type       | Description
 ----------------|------------|--------------------------------------
-id              | integer    |  A unique identifier for the observation type.    
 status          | String     | The status of the observation can be either `active` or `review`.
 version         | integer    | The current update iteration of the observation.
 created_at      | DateTime   | Date when the observation has been created of last updated. 
@@ -18,6 +17,7 @@ The `properties` object further contains an arbitrary number of members represen
 
 ````````````````````````````
 {
+    "id": 15,
     "type": "Feature",
     "geometry": {
         "type": "Point",
@@ -27,7 +27,6 @@ The `properties` object further contains an arbitrary number of members represen
         ]
     },
     "properties": {
-        "id": 15,
         "status": "active",
         "version": 1,
         "created_at": "2014-03-24T13:02:09.937Z",
