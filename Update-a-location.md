@@ -11,7 +11,22 @@ location_id     | Integer   | A unique identifier for the location.
 
 #### Request body parameters
 
-N/A
+Partial updates are allowed. If a key is not present the attribute remains unchanged. 
+
+Parameter       | Type      | Description
+----------------|-----------|--------------------------------------
+geometry        | String    | A valid [GeoJSON geometry](http://geojson.org/geojson-spec.html#geometry-objects).
+properties      | Object    | Attributes of the observation.
+
+The `properties` object may contain the following members. Partial updates are allowed. If a key is not present the attribute remains unchanged. 
+
+Parameter   | Type      | Description
+------------|-----------|-------------------------------------------
+name        | String    | A name for the location.
+description | String    | A detailed description of the nature of the location.
+status      | String    | `active` or `review`
+private     | Booolean  | Indicates of the location is private (`true`) or public (`false`)
+private_for_project | integer | Unique identifier of the project the location has been assigned to. If set the private location may be used for contributions in the project. 
 
 #### Response codes
 
