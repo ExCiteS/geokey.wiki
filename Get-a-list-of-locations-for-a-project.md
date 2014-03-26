@@ -12,44 +12,6 @@ project_id      | Integer   | A unique identifier for the project.
 
 N/A
 
-##### Properties object members
-
-Parameter       | Type      | Description
-----------------|-----------|--------------------------------------
-observationtype | integer   | Unique identifier of the observation type that should be user to valide the contribution.
-location        | Object    | Details of the location of the observation. See [[Location API response]] for description. If `id` is present, the existing location will be user for the observation, otherwise a new observation will be created. 
-
-The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
-
-##### Example
-
-````````````````````````````
-{
-    "type": "Feature",
-    "geometry": {
-        "type": "Point",
-        "coordinates": [
-            -0.134046077728271,
-            51.52439200896907
-        ]
-    },
-    "properties": {
-        "key_1": "value 1",
-        "key_2": 12,
-        "observationtype": 27,
-        "location": {
-            "id": 25,
-            "name": "UCL",
-            "description": "UCL's main quad",
-            "status": "active",
-            "created_at": "2014-03-24T13:02:09.920Z",
-            "private": true,
-            "private_for_project": null
-        }
-    }
-}
-````````````````````````````
-
 #### Response codes
 
 Code  |  Reason
