@@ -12,6 +12,7 @@ Welcome to the Open Community Maps Wiki.
 * [[Basics]]
 * [[Data Model]]
 * [[Platform Code Structure]]
+* [[Testing]]
 
 ### AJAX API
 * Projects
