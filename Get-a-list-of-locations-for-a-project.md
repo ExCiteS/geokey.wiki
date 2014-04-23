@@ -36,10 +36,10 @@ A [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-colle
                 "coordinates": [-0.134040713310242, 51.52447878755655]
             },
             "properties": {
-                "name": "UCL",
-                "description": "UCL's main quad",
+                "name": "Victoria Memorial",
+                "description": "It's at Buckingham Palace",
                 "status": "active",
-                "created_at": "2014-03-24T13:02:09.920Z"
+                "created_at": "2014-04-23T10:20:18.799Z"
             }
         }
     ]
