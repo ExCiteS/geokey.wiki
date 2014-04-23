@@ -25,5 +25,23 @@ Code  |  Reason
 A [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-collection-objects) of all locations available for the project. The properties of each feature correspond to [[Location API response]] object properties. 
 
 ````````````````````````````
-
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": 58,
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [-0.134040713310242, 51.52447878755655]
+            },
+            "properties": {
+                "name": "UCL",
+                "description": "UCL's main quad",
+                "status": "active",
+                "created_at": "2014-03-24T13:02:09.920Z"
+            }
+        }
+    ]
+}
 ````````````````````````````
