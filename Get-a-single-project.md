@@ -41,6 +41,36 @@ A [[Project API response]] object.
       "status": "active"
       "created_at": "2014-03-13T15:42:31.982Z"
     }
+  ],
+  "observationtype": [
+    {
+      "id": 17, 
+       "name": "Trash bins", 
+       "description": "Trash bins around Warren Street Station",
+       "status": "active",
+       "fields": [
+         {
+           "id": 34, 
+           "name": "Lookup field",
+           "description": "Lookup field description", 
+           "required": false, 
+           "status": "active", 
+           "lookupvalues": [
+             {
+               "id": 19, 
+               "name": "Gonzo"
+             }
+           ], 
+         }, 
+         {
+           "id": 33, 
+           "name": "Text field",
+           "description": "Text field description", 
+           "status": "active", 
+           "required": false
+         }
+       ]
+     }
   ]
 }
 ````````````````````````````
