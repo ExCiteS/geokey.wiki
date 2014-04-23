@@ -39,8 +39,24 @@ Code  |  Reason
 
 #### Response
 
-A [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-collection-objects) of all locations available for the project. The properties of each feature correspond to [[Location API response]] object properties. 
+A [GeoJSON Feature](http://geojson.org/geojson-spec.html#feature-objects) of all locations available for the project. The properties of each feature correspond to [[Location API response]] object properties. 
 
 ````````````````````````````
-
+{
+    "id": 1,
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -0.140612125396729,
+            51.501763857255106
+        ]
+    },
+    "properties": {
+        "name": "Victoria Memorial",
+        "description": "It's at Buckingham Palace",
+        "status": "active",
+        "created_at": "2014-04-23T10:20:18.799Z"
+    }
+}
 ````````````````````````````
