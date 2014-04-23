@@ -36,9 +36,13 @@ Welcome to the Open Community Maps Wiki.
 * Projects
   * [[Get a list of all projects]]
   * [[Get a single project]]
+* Observation types
+  * [[Get a single observation type]]
 * Contributions
   * [[Add a new contribution]]
   * [[Update a contribution]]
   * [[Delete a contribution]]
   * [[Get a list of locations for a project]]
   * [[Update a location]]
+* Views
+  * [[Get a single view]]
