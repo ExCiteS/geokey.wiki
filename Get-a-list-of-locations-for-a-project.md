@@ -1,6 +1,6 @@
 * API endpoint: `/api/projects/:project_id/locations`
 * HTTP method: `GET`
-* Authorisation: OAtuth2
+* Authorisation: OAuth2
 
 #### Request URL parameters  
 
