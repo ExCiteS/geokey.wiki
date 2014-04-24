@@ -6,7 +6,8 @@ id          | Integer  | A unique identifier for the view.
 name        | String   | The name of the view.
 description | String   | The detailed description of the nature of the view.
 status      | String   | `active` only
-created_at  |  Timestamp |  Date and time, when the project was created.   
+created_at  | Timestamp |  Date and time, when the project was created.
+observations | Object | [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-collection-objects) of observations through this view.
 
 
 
