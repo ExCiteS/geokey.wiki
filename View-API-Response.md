@@ -20,6 +20,10 @@ created_at  |  Timestamp |  Date and time, when the project was created.
     "description": "View description",
     "status": "active", 
     "created_at": "2014-01-23T12:30:48.231Z"
+    "observations": {
+      "type": "FeatureCollection",
+      "features": [...]
+    }
   }
 }
 ````````````````````````````
