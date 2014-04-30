@@ -7,7 +7,7 @@
 5. Install git: `sudo install git`
 6. Checkout master branch: `git clone https://github.com/ExCiteS/opencommunitymaps.git`
 7. `cd opencommunitymaps`
-8. `pip install requirements.txt` (You may have to install the Python development headers beforehand: `sudo apt-get install python-dev`
+8. `pip install -r requirements.txt` (You may have to install the Python development headers beforehand: `sudo apt-get install python-dev`
   - There's a bug in django-oauth-provider causing the OAuth endpoints not to work properly; Hence, the package has to be updated to the latest commit to the master branch:
 `pip install git+git://github.com/caffeinehit/django-oauth2-provider.git`
 9. Change the database settings in opencomap/settings.py according to your database name and user credentials
