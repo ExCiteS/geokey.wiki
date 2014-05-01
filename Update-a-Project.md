@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/:project_id`
+* API endpoint: `/ajax/projects/:project_id/`
 * HTTP method: `PUT`
 * Authorisation: Required
 
