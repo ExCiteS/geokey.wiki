@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/observations/:observation_id`
+* API endpoint: `/api/projects/:project_id/observations/:observation_id/`
 * HTTP method: `DELETE`
 * Authorisation: OAtuth2
 
