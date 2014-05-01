@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/:project_id/observationtypes/:observationtype_id/fields/:field_id/lookupvalues`
+* API endpoint: `/ajax/projects/:project_id/observationtypes/:observationtype_id/fields/:field_id/lookupvalues/`
 * HTTP method: `POST`
 * Authorisation: Required
 
