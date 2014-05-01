@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/:project_id/observationtypes/:observationtype_id/fields/:field_id/lookupvalues/:value_id`
+* API endpoint: `/ajax/projects/:project_id/observationtypes/:observationtype_id/fields/:field_id/lookupvalues/:value_id/`
 * HTTP method: `DELETE`
 * Authorisation: Required
 
