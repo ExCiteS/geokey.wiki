@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects`
+* API endpoint: `/api/projects/`
 * HTTP method: `GET`
 * Authorisation: OAuth2
 
