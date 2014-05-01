@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/observations`
+* API endpoint: `/api/projects/:project_id/observations/`
 * HTTP method: `POST`
 * Authorisation: OAuth2
 
