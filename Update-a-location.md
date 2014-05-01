@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/locations/:location_id`
+* API endpoint: `/api/projects/:project_id/locations/:location_id/`
 * HTTP method: `PUT`
 * Authorisation: OAtuth2
 
