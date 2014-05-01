@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/observationtypes/:observationtype_id`
+* API endpoint: `/api/projects/:project_id/observationtypes/:observationtype_id/`
 * HTTP method: `GET`
 * Authorisation: OAuth2
 
