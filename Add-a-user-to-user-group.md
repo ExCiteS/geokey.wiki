@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/projects/:project_id/usergroups/:group_id/users`
+* API endpoint: `/ajax/projects/:project_id/usergroups/:group_id/users/`
 * HTTP method: `POST`
 * Authorisation: Required
 
