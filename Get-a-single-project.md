@@ -42,7 +42,7 @@ A [[Project API response]] object.
       "created_at": "2014-03-13T15:42:31.982Z"
     }
   ],
-  "observationtype": [
+  "observationtypes": [
     {
       "id": 17, 
        "name": "Trash bins", 
