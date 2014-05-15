@@ -31,6 +31,7 @@ This endpoint is available to members of user groups that are assigned to that v
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
+view_id         | Integer   | **Optional.** A unique identifier for the view.
 observation_id  | Integer   | A unique identifier for the observation.
 
 #### Request body parameters
@@ -42,5 +43,5 @@ N/A
 Code  |  Reason
 ------|-----------------------------------------
  204  | The observation has been deleted successfully.
- 403  | The user signed with request is not allowed to contribute to the project. 
+ 403  | The user signed with request is not allowed to delete the observation (refer to [API endpoints](#api-endpoints) for clearification). 
  404  | The project identified by the given `project_id` could not be found in the database or the project has been deleted.
