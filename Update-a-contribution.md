@@ -62,7 +62,7 @@ Code  |  Reason
 ------|-----------------------------------------
  200  | The observation has been saved successfully.
  400  | One or more attributes provided with the observation not valid according to the observation type definition.
- 403  | The user signed with request is not allowed to edit the data (refer to [API endpoints](#API-endpoints). 
+ 403  | The user signed with request is not allowed to edit the data (refer to [API endpoints](#api-endpoints). 
  404  | The project identified by the given `project_id` could not be found in the database or the project has been deleted.
 
 #### Response
