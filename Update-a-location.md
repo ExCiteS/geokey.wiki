@@ -1,6 +1,6 @@
 * API endpoint: `/api/projects/:project_id/locations/:location_id/`
 * HTTP method: `PUT`
-* Authorisation: OAtuth2
+* Authorisation: [[OAuth2 Authentication]]
 
 #### Request URL parameters  
 
