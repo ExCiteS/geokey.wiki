@@ -33,6 +33,7 @@ Welcome to the Open Community Maps Wiki.
 
 ### Public API
 
+* [[OAuth2 Authentication]]
 * Projects
   * [[Get a list of all projects]]
   * [[Get a single project]]
