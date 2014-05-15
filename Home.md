@@ -41,6 +41,7 @@ Welcome to the Open Community Maps Wiki.
   * [[Get a single observation type]]
 * Views
   * [[Get a single view]]
+  * [[My contributions]]
 * Contributions
   * [[Add a new contribution]]
   * [[Update a contribution]]
