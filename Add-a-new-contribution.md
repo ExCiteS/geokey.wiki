@@ -1,6 +1,6 @@
 * API endpoint: `/api/projects/:project_id/observations/`
 * HTTP method: `POST`
-* Authorisation: OAuth2
+* Authorisation: [[OAuth2 Authentication]]
 
 #### Request URL parameters  
 
