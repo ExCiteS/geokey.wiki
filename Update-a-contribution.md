@@ -1,4 +1,22 @@
+#### API endpoints
+
+Depending on your role within the project, there are different endpoints for updating an observation. 
+
+##### Project Administrators
+
 * API endpoint: `/api/projects/:project_id/observations/:observation_id/`
+* HTTP method: `PUT`
+* Authorisation: [[OAuth2 Authentication]]
+
+##### Project Contributors
+
+* API endpoint: `/api/projects/:project_id/mycontributions/:observation_id/`
+* HTTP method: `PUT`
+* Authorisation: [[OAuth2 Authentication]]
+
+##### Members of user groups assigned to views
+
+* API endpoint: `/api/projects/:project_id/views/:view_id/:observation_id/`
 * HTTP method: `PUT`
 * Authorisation: [[OAuth2 Authentication]]
 
