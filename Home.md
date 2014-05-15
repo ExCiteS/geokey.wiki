@@ -39,11 +39,15 @@ Welcome to the Open Community Maps Wiki.
   * [[Get a single project]]
 * Observation types
   * [[Get a single observation type]]
+* Views
+  * [[Get a single view]]
 * Contributions
   * [[Add a new contribution]]
   * [[Update a contribution]]
   * [[Delete a contribution]]
   * [[Get a list of locations for a project]]
   * [[Update a location]]
-* Views
-  * [[Get a single view]]
+  * Comments
+    * [[Add a comment to an observation]]
+    * [[Update a comment]]
+    * [[Delete a comment]]
