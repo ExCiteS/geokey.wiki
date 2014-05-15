@@ -58,4 +58,4 @@ Each app is made up of the following components.
 - **models:** Model definitions.
 - **serializers:** [Django Rest Framework](http://www.django-rest-framework.org/) serialisers for model instances used to validate updates and serialise objects in APIs.
 - **views:** [Django class-based views](https://docs.djangoproject.com/en/1.3/ref/class-based-views/) for the app.
-- **tests:** Unit tests for the app.
+- **tests:** Unit and integration tests for the app.
