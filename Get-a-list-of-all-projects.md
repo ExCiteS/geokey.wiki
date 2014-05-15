@@ -1,6 +1,6 @@
 * API endpoint: `/api/projects/`
 * HTTP method: `GET`
-* Authorisation: OAuth2
+* Authorisation: [[OAuth2 Authentication]]
 
 #### Request URL parameters  
 
