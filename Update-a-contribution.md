@@ -25,6 +25,7 @@ Depending on your role within the project, there are different endpoints for upd
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
+view_id         | Integer   | **Optional.** A unique identifier for the view.
 observation_id  | Integer   | A unique identifier for the observation.
 
 #### Request body parameters
