@@ -1,6 +1,6 @@
 * API endpoint: `/api/projects/:project_id/observationtypes/:observationtype_id/`
 * HTTP method: `GET`
-* Authorisation: OAuth2
+* Authorisation: [[OAuth2 Authentication]]
 
 #### Request URL parameters  
 
