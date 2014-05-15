@@ -8,7 +8,7 @@ description | String    |  Optional. The detailed description of the nature of t
 created_at  | Timestamp |  Date and time, when the project was created.   
 status      | Integer   |  `active` or `inactive`
 views       | Array     | A list of [[View API Response]] objects assigned to this project.
-observationtyprs | Array | A list of [[Observation Type API Response]] objects assigned to the project
+observationtypes | Array | A list of [[Observation Type API Response]] objects assigned to the project
 
 #### Example
 
