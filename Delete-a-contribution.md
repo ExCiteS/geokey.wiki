@@ -1,6 +1,6 @@
 * API endpoint: `/api/projects/:project_id/observations/:observation_id/`
 * HTTP method: `DELETE`
-* Authorisation: OAtuth2
+* Authorisation: [[OAuth2 Authentication]]
 
 #### Request URL parameters  
 
