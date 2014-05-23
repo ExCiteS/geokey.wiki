@@ -18,7 +18,7 @@ N/A
 Code  |  Reason
 ------|-----------------------------------------
  200  |  The view has been returned successfully.
- 403  |  The user that has been identified with the request is eligible to access the view.
+ 403  |  The user that has been identified with the request is not eligible to access the view.
  404  |  The view identified by the given ID could not be found in the database, has been deleted or has not been assigned to the project.
 
 #### Response
