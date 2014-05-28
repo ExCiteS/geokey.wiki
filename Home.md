@@ -44,6 +44,7 @@ Welcome to the Open Community Maps Wiki.
   * [[My contributions]]
 * Contributions
   * [[Add a new contribution]]
+  * [[Get a single contribution]]
   * [[Update a contribution]]
   * [[Delete a contribution]]
   * [[Get a list of locations for a project]]
