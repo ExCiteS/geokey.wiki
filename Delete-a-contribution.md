@@ -1,6 +1,6 @@
 #### API endpoints
 
-Depending on your role within the project, there are different endpoints for updating an observation. 
+Depending on your role within the project, there are different endpoints for deleting an observation. 
 
 ##### Project Administrators
 
