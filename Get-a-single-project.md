@@ -40,13 +40,13 @@ A [[Project API response]] object.
       "id": 3,
       "name": "View name",
       "description": "View description",
-      "status": "active"
+      "status": "active",
       "created_at": "2014-03-13T15:42:31.982Z"
     }
   ],
   "observationtypes": [
     {
-      "id": 17, 
+       "id": 17, 
        "name": "Trash bins", 
        "description": "Trash bins around Warren Street Station",
        "status": "active",
