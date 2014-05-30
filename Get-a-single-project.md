@@ -32,7 +32,9 @@ A [[Project API response]] object.
   "description": "A project description", 
   "created_at": "2014-01-14T14:05:51.349Z", 
   "isprivate": false,
-  "everyonecontributes": true, 
+  "is_admin": true,
+  "is_involved": true,
+  "can_contribute": true,
   "views": [
     {
       "id": 3,
