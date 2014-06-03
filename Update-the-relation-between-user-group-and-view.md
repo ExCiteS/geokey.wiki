@@ -34,3 +34,14 @@ The view has no relation with the user group or is not assigned to the project o
 
 #### Response:
 
+A [[View UserGroup relation API Response]] object.
+
+````````````````````````````
+{
+  "id": 17, 
+  "can_read": true,
+  "can_view": true,
+  "can_moderate": false
+}
+````````````````````````````
+
