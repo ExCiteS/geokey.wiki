@@ -164,20 +164,23 @@ private_for_project | [Project](#project) | Reference to a project, throughout w
 ### Observation
 
 Field name | Type         | Description
------------|--------------|------------
-id         |  integer     |  A unique identifier for a Observation.    
-data       |  Dictionary  |  Key-value-pairs characterising the Observation. Mandatory keys and allowed data type and value ranges are defined through the FeatureType of the parent Feature.   
-feature    |  [Location](#location) |  Reference to the Location of the Observation.   
-observationtype | [ObservationType](#observationtype) | The observationtype against which the observation is validated. 
-status     |  char(20)    |  The status of the observation. Must be one of `active`, `inactive`, `review`, `deleted`.
-creator    |  [User](Data-Model#user)        |  Reference to the User who created the Feature.   
-created_at |  Timestamp   |  Date and time, when the Feature was created.
+-----------|--------------|------------  
+location   | [Location](#location) |  Reference to the Location of the Observation.   
+observationtype | [ObservationType](#observationtype) | The observationtype against which the observation is validated.
+project    | [Project](#project) | Reference to the project this observation has been contributed to
+attributes | Dictionary  |  Key-value-pairs characterising the Observation. Mandatory keys and allowed data type and value ranges are defined through the FeatureType of the parent Feature.   
+status     | char(20)    |  The status of the observation. Must be one of `active`, `inactive`, `review`, `deleted`.
+creator    | [User](Data-Model#user)  | Reference to the User who created the observation.   
+created_at | Timestamp   |  Date and time, when the Feature was created.
+updator    | [User](Data-Model#user)  | Reference to the User who updated the observation.  
+version    | integer | Version number of the current state of the observation
+review_comment | TextField | A special comment attached to the observation when flagged for review.
+history    | List of [Observation](#observation) | A list of all versions of the observation that have been stored. 
 
 ### Comment
 
 Field name | Type         | Description
 -----------|--------------|------------
-id         | integer     |  A unique identifier for a Comment.    
 text       | text        |  The content of the Comment.   
 respondsto | [Comment](#comment)     |  Optional. Reference to the original Comment of this Comment is a response to another one.    
 commentto  | [Observation](#observation)  |  Reference to either the Feature or the Observation to which the Comment is related.   
