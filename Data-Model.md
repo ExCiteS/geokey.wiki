@@ -30,13 +30,38 @@ creator             | [User](#user)           | Reference to the User who create
 created_at          | DateTime                | Date and time, when the project was created.
 admins              | List of [User](#user)   | A list of users that are administrators of the project.
 
+## users
+
+### User
+
+Field name          | Type                    | Description
+--------------------|-------------------------|------------
+email               | email                   | The email address of the user. Is also the username througour the system.
+display_name        | varchar(50)             | A display name chosen by the user.
+is_active           | boolean                 | Indicates if the user is active.
+date_joined         | DateTime                | The date the user registered to the platform.
+
 ### UserGroup
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
-id                  | integer                 | A unique identifier for a project. 
-name                | varchar(100)            | The name of the user group, either _administrators_ or _contributors_.
+name                | varchar(100)            | The name of the user group.
+description         | text                    | A detailed description of the nature of the user group.
 users               | [User](#user)           | A set of users that are members of this group. 
+project             | [Project](#project)     | A reference to the project this user group is assigned to.
+can_contribute      | boolean                 | Indicates if the members of the user group can contribute to the project.
+
+### ViewUserGroup
+
+Defines the relation between a [user group](#usergroup) and a [view](#view). User to grant members of the user group permissions on the view. 
+
+Field name          | Type                    | Description
+--------------------|-------------------------|------------
+usergroup           | [UserGroup](#usergroup) | Reference to the user group of the relation
+view                | [View](#view)           | Reference to the view of the relation
+can_moderate        | boolean                 | Indicates if members of the group can moderate data in the view.
+can_read            | boolean                 | Indicates if members of the group can read data in the view.
+can_view            | boolean                 | Indicates if members of the group can view data in the view.
 
 ## observationtypes
 
