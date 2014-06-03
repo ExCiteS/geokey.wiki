@@ -69,7 +69,6 @@ can_view            | boolean                 | Indicates if members of the grou
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
-id                  | integer                 | A unique identifier for a observation type. 
 name                | varchar(100)            | The name of the observation type.
 description         | text                    | The detailed description of the nature of the observation type. 
 status              | integer                 | The status of the feature type. Must be one of `active` or `inactive`.
@@ -78,8 +77,7 @@ project             | [Project](#project)  | Reference to the project this obser
 ### Field
 
 Field name          | Type           | Description
---------------------|----------------|------------
-id                  | integer        | A unique identifier for a field.    
+--------------------|----------------|------------   
 name                | varchar(100)   | The name of the field.
 key                 | varchar(30)    | A key for the field, consisting of alphanumerical values. This key will the key of the key-value pairs stored with an observation in the `hstore`. Also the key will identify the field in API responses. 
 description         |  text          | The detailed description of the nature of the field.    
@@ -110,7 +108,7 @@ Defines a field for date and time input.
 
 **No additional properties to [Field](Data-Model#field).**
 
-#### LookupField
+#### SingleLookupField
 
 **No additional properties to [Field](Data-Model#field).**
 
