@@ -33,6 +33,9 @@ Welcome to the Open Community Maps Wiki.
   * [[Delete a view]]
   * [[Add user to a view user group]]
   * [[Remove user from a view user group]]
+* Applications
+  * [[Update an application]]
+  * [[Delete an application]]
 
 ### Public API
 
