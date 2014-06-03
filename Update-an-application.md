@@ -28,7 +28,7 @@ Code  |  Reason
 
 #### Response:
 
-A [[Application API Response]] object.
+An [[Application API Response]] object.
 
 ````````````````````````````
 {
