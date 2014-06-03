@@ -22,6 +22,7 @@ Welcome to the Open Community Maps Wiki.
 * Users
   * [[Add a user to user group]]
   * [[Remove user from a user group]]
+  * [[Query existing users]]
 * Observation types
   * [[Update an observation type]]
   * [[Update a field]]
