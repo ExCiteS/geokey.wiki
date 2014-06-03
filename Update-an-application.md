@@ -17,6 +17,8 @@ All parameters are optional. If an parameter is not provided the respective para
 Parameter    | Type      | Description
 -------------|-----------|--------------------------------------
 description  |  String   | The detailed description of the nature of the application.
+download_url |  String   | The download url or url of the home page to the application.
+redirect_url |  String   | The url a client is redirected to after successful authorisation.
 
 #### Response codes
 
@@ -32,6 +34,10 @@ An [[Application API Response]] object.
 
 ````````````````````````````
 {
-
+    "id": 21,
+    "name": "Application name",
+    "description": "Application description",
+    "download_url": "http://example.com",
+    "redirect_url": "http://example.com/app"
 }
 ````````````````````````````
