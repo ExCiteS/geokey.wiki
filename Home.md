@@ -17,6 +17,9 @@ Welcome to the Open Community Maps Wiki.
 * Projects
   * [[Update a project]]
   * [[Delete a project]]
+  * [[Add an admin to the project]]
+  * [[Remove an admin from the project]]
+* Users
   * [[Add a user to user group]]
   * [[Remove user from a user group]]
 * Observation types
