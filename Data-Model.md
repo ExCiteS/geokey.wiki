@@ -1,5 +1,7 @@
 ## Overview
 
+![Data model overview](http://excites.github.io/opencommunitymaps/img/model.png)
+
 Participatory mapping activities are organised into [projects](#project). Each project has a different objective and geographic extent. Users who are member of a project contribute perceptions or measurements of their environment to a project and access these contributions via views. 
 
 Perceptions and measurements are contributed to a project using [observations](#observation). Each observation further has a [location](#location). That way different users can contribute different perceptions on the same location or continuous measurements can be collected for a certain location. Users can further add [comments](#comment) to observations and reply to comments.
