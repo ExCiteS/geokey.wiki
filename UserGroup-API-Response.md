@@ -15,16 +15,12 @@ users       | Array    | Array of [[User API Response]] objects.
     "name": "Map Viewers",
     "users": [
       {
-        "username": "peter", 
-        "first_name": "peter", 
-        "last_name": "schmeichel", 
+        "display_name": "peter", 
         "email": "peter@schmeichel.dk", 
         "id": 438
       }, 
       {
-        "username": "carlos", 
-        "first_name": "carlos", 
-        "last_name": "valderama", 
+        "display_name": "carlos", 
         "email": "carlos@valderama.de", 
         "id": 437
       }
