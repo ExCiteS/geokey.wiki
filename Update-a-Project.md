@@ -15,7 +15,8 @@ All parameters are optional. If an parameter is not provided the respective para
 
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
-description |  String   |  The detailed description of the nature of the project.    
+description |  String   |  The detailed description of the nature of the project.
+isprivate   |  Boolean  |  Indicates if the project shall be private or not.
 status      |  integer  |  Must be one of: `active` or `inactive`
 
 #### Response codes
