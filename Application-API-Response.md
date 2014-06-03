@@ -1,4 +1,13 @@
-## Example
+#### Response parameters
+
+Parameter   | Type     | Description
+------------|----------|--------------------------------------
+id          | Integer  | A unique identifier for the application.    
+name        | String   | The name of the application.
+description | String   | The detailed description of the nature of the application.
+download_url
+
+#### Example
 
 `````````````````
 {
