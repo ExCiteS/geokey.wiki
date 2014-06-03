@@ -129,8 +129,7 @@ field               |  [LookupField](#lookupfield)   |  A reference to the Looku
 ### View
 
 Field name  | Type          | Description
-------------|---------------|------------
-id          |  integer      |  A unique identifier for the view.    
+------------|---------------|------------ 
 name        |  varchar(100) |  The name of the View.   
 description |  text         |  The detailed description of the nature of the Observation.    
 project     |  [Project](#project)      |  Reference to the parent Project of the View.   
@@ -138,17 +137,14 @@ status      |  char(20)      |  The status of the view. Must be one of `active` 
 creator     |  [User](Data-Model#user)         |  Reference to the User who created the View.   
 created_at  |  Timestamp    |  Date and time, when the View was created.
 
-### ViewGroup
+### Rule
 
-Field name | Type         | Description
------------|--------------|------------
-id         | integer      | A unique identifier for the view group.
-name        | varchar(100) |  The name of the view group.   
-description | text         |  The detailed description of the nature of the view group. 
-can_edit   | boolean      | If `True` the members of this group are permitted to edit existing Features and Observations of the View. 
-can_read   | boolean      | If `True` the members of this group are permitted to access the data and download in machine readable formats — such as JSON, XML or CSV.
-can_view   | boolean      | If `True` the members of this group are permitted to access pre-rendered maps of the data through a web-compliant image format (e.g.; PNG, JPEG)  — for instance using a tile map service.
-view       | [View](#view) | Reference to the view the group is assigned to.
+Field name        | Type          | Description
+------------------|---------------|------------
+view              | [View](#view) | Reference to the view the rule is assigned to. 
+observation_type  | [ObservationType](#observationtype) | Reference to the observation type the rule refers to.
+filters           | Dictionary   | A dictionary of filter definitions.
+status            | char(20)     | The status of the rule. Must be one of `active` or `deleted`.  
 
 ## contributions
 
