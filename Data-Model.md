@@ -22,16 +22,13 @@ In the following sections the model entities and their properties are discusses 
 
 Field name          | Type                    | Description
 --------------------|-------------------------|------------
-id                  | integer                 | A unique identifier for a project. 
 name                | varchar(100)            | The name of the project.
 description         | text                    | A detailed description of the nature of the project. 
 isprivate           | boolean                 | Indicates whether the Project can be accessed by the public or only by project members. Defaults to `False`. 
-everyonecontributes | boolean                 | Indicates whether all registered users of a system can contribute data to the project. If `False` only members of the ProjectContributorGroup or the ProjectAdministratorGroup can contribute data to the project. Defaults to `True`.
 status              | char(20)                | The status of the project. Must be one of `active`, `inactive` or `deleted`
 creator             | [User](#user)           | Reference to the User who created the project.
 created_at          | DateTime                | Date and time, when the project was created.
-admins              | [UserGroup](#usergroup) | The administrators user group.
-contributors        | [UserGroup](#usergroup) | The contributors user group.
+admins              | List of [User](#user)   | A list of users that are administrators of the project.
 
 ### UserGroup
 
