@@ -22,7 +22,7 @@ Code  |  Reason
 
 #### Response
 
-A [[Project API response]] object.
+A full [[Project API response]] object.
 
 ````````````````````````````
 {
