@@ -9,10 +9,9 @@ Welcome to the Open Community Maps Wiki.
 
 ## Developer Guide
 
-* [[Basics]]
+* [[Contributing]]
 * [[Data Model]]
 * [[Platform Code Structure]]
-* [[Testing]]
 
 ### AJAX API
 * Projects
