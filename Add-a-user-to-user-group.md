@@ -37,15 +37,11 @@ A [[UserGroup API Response]] object.
   "users": [
     {
        "id": 12
-       "username": "george", 
-       "first_name": "George", 
-       "last_name": "Best", 
+       "display_name": "george",
        "email": "eric@best.uk"
     }, {
       "id": 11,
-      "username": "eric", 
-      "first_name": "Eric", 
-      "last_name": "Cantona", 
+      "display_name": "eric"
       "email": "eric@cantona.fr"
     }
   ]
