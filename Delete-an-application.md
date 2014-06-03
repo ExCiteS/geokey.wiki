@@ -18,7 +18,7 @@ N/A
 
 Code  |  Reason
 ------|-----------------------------------------
- 20a  |  The application has been deleted successfully.   
+ 204  |  The application has been deleted successfully.   
  403  |  The user that has been signed with the request is not the owner of this application and therefore not allowed to deleted the app. 
  404  | The application was not found in the data base.
 
