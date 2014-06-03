@@ -1,4 +1,4 @@
-* API endpoint: `/ajax/apps/:app_id/
+* API endpoint: `/ajax/apps/:app_id/`
 * HTTP method: `PUT`
 * Authorisation: Required
 
