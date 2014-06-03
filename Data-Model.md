@@ -152,14 +152,14 @@ status            | char(20)     | The status of the rule. Must be one of `activ
 
 Field name   | Type           | Description
 -------------|----------------|------------
-id           |  integer       | A unique identifier for the location.
 name         |  varchar(100)  | The name of the location.   
 description  |  text          | The detailed description of the nature of the location.
 geometry     |  Geometry      | The geographic representation of the locationMust be set in ESPG:4326.   
-project      | [Project](#project)       |  Reference to the Project to which the location has been contributed to.   
-status       |  char(20)       |  The status of the location. Must be one of `active`, `inactive`, `review`.
-creator      |  [User](#user)          |  Reference to the User who created the Feature.   
-created_at   |  Timestamp     |  Date and time, when the Feature was created. 
+status       |  char(20)      | The status of the location. Must be one of `active`, `review`.
+creator      |  [User](#user) | Reference to the User who created the Feature.
+created_at   |  Timestamp     | Date and time, when the Feature was created. 
+private      | boolean        | Indicates if the location is private, i.e. not allowed to be used for other observations. 
+private_for_project | [Project](#project) | Reference to a project, throughout which this location may be re-used. If empty and `private == True`, then the location can not be re-used with other observations. If empty and `private == False`, then the location can be re-used with other observations in all projects registered in the platform.
 
 ### Observation
 
