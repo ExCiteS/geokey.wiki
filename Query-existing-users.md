@@ -25,11 +25,11 @@ Code  |  Reason
 
 #### Response
 
-An array [[User API Response]] objects.
+An array [[User API Response]] objects that match the query string.
 
 ````````````````````````````
 {
-  "users": [
+  [
     {
        "id": 12
        "display_name": "george",
