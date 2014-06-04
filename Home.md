@@ -4,7 +4,7 @@ Welcome to the Open Community Maps Wiki.
 
 * [[A Vision for Open Community Maps]]
 * [[How to install]]
-* [[Helpful ressources]]
+* [[Helpful resources]]
 
 ## Developer Guide
 
