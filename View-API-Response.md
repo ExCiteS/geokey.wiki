@@ -21,6 +21,7 @@ observations | Object | [GeoJSON FeatureCollection](http://geojson.org/geojson-s
     "name": "View name", 
     "description": "View description",
     "status": "active", 
+    "isprivate": ture, 
     "created_at": "2014-01-23T12:30:48.231Z"
     "observations": {
       "type": "FeatureCollection",
