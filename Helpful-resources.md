@@ -4,7 +4,7 @@
 
 ## Leaflet
 
-- [Leaflet Tips and Tricks](https://leanpub.com/leaflet-tips-and-tricks/read)
+- [Leaflet Tips and Tricks](https://leanpub.com/leaflet-tips-and-tricks/read/)
 
 ## Git and Github
 
