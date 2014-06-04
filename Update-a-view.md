@@ -35,7 +35,8 @@ A minified [[View API Response]] object.
     "id": 66, 
     "name": "View name", 
     "description": "View description",
-    "status": "active"
+    "status": "active",
+    "isprivate": true
   }
 }
 ````````````````````````````
