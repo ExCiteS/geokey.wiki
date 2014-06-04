@@ -27,7 +27,7 @@ Code  |  Reason
 
 #### Example response:
 
-A minified [[View API Response]] object, not containing user groups. 
+A minified [[View API Response]] object. 
 
 ````````````````````````````
 {
@@ -35,15 +35,7 @@ A minified [[View API Response]] object, not containing user groups.
     "id": 66, 
     "name": "View name", 
     "description": "View description",
-    "status": "active", 
-    "created_at": "2014-01-23T12:30:48.231Z", 
-    "creator": {
-      "id": 391,
-      "username": "eric", 
-      "first_name": "Eric", 
-      "last_name": "Cantona", 
-      "email": "eric@cantona.fr"
-    }
+    "status": "active"
   }
 }
 ````````````````````````````
