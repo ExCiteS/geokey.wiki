@@ -3,9 +3,11 @@
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
 id          | integer   |  A unique identifier for a comment
-text
-creator
-respondsto
+text        |           |
+creator     |           |
+created_at  |           |
+respondsto  |           |
+responses   |           |
 
 #### Example
 
