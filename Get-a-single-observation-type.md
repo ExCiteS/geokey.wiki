@@ -34,23 +34,32 @@ A [[Observation Type API response]] object.
   "fields": [
     {
       "id": 34, 
-      "name": "Lookup field",
-      "description": "Lookup field description", 
+      "name": "Country",
+      "key": "country"
+      "description": "Select a country", 
       "required": false, 
-      "status": 0, 
+      "fieldtype": "LookupField",
       "lookupvalues": [
         {
-          "status": 1, 
           "id": 19, 
-          "name": "Gonzo"
+          "name": "United Kingdom"
+        },
+        {
+          "id": 20, 
+          "name": "France"
+        },
+        {
+          "id": 21, 
+          "name": "United States"
         }
       ], 
     }, 
     {
       "id": 33, 
-      "name": "Text field",
-      "description": "Text field description", 
-      "status": 0, 
+      "name": "Name",
+      "key": "name",
+      "description": "The name of the company", 
+      "fieldtype": "TextField",
       "required": false
     }
   ]
