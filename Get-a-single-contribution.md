@@ -8,7 +8,7 @@ Depending on your role within the project, there are different endpoints for get
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
-This endpoint is available to project administrators only. If you are not a project administrator, the service will response with a `403 Permission denied` status code.
+This endpoint is available to project administrators only. If you are not a project administrator, the service will response with a `403 Permission Denied` status code.
 
 ##### Project Contributors
 
