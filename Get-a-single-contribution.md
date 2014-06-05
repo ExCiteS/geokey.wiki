@@ -25,3 +25,31 @@ This endpoint is available to project contributors only. If you are not a projec
 * Authorisation: [[OAuth2 Authentication]]
 
 This endpoint is available to members of user groups that are assigned to that view and are permitted to edit data. If the authenticated user is not member of any group with editing permissions, the service will response with a `403 Permission denied` status code.
+
+#### Request URL parameters  
+
+Parameter       | Type      | Description
+----------------|-----------|--------------------------------------
+project_id      | Integer   | A unique identifier for the project.
+view_id         | Integer   | Optional. The unique identifier for the view.
+observation_id  | Integer   | Optional. The unique identifier for the observation.
+
+#### Request body parameters
+
+N/A 
+
+#### Response codes
+
+Code  |  Reason
+------|-----------------------------------------
+ 200  |  The observation has been returned successfully.
+ 403  |  The observation is not accessible through this endpoint. See above for details. 
+ 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database.
+
+#### Response
+
+A full [[Observation API response]] object.
+
+````````````````````````````
+
+````````````````````````````
