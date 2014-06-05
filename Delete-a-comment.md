@@ -1,10 +1,10 @@
 #### API endpoints
 
-Depending on your role within the project, there are different endpoints for getting a single observation. 
+Depending on your role within the project, there are different endpoints for deleting a single comment. 
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/observations/:observation_id/comments/`
+* API endpoint: `/api/projects/:project_id/observations/:observation_id/comments/:comment_id/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/mycontributions/:observation_id/comments/`
+* API endpoint: `/api/projects/:project_id/mycontributions/:observation_id/comments/:comment_id/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/views/:view_id/:observation_id/comments/`
+* API endpoint: `/api/projects/:project_id/views/:view_id/:observation_id/comments/:comment_id/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -36,43 +36,16 @@ observation_id  | Integer   | The unique identifier for the observation.
 
 #### Request body parameters
 
-Parameter       | Type      | Description
-----------------|-----------|--------------------------------------
-text            | String    | The content of the comment
-respondsto      | Integer   | The ID of a comment this comment responds to.
-
-```
-{
-    "text": "Really? I think the smørrebrød is not authentic."
-    "respondsto": 66
-}
-```
+N/A
 
 #### Response codes
 
 Code  |  Reason
 ------|-----------------------------------------
- 201  |  The comment has been created successfully.
- 400  |  The comment you try to respond to is not a comment to this observation.
+ 204  |  The comment has been deleted successfully.
  403  |  The observation is not accessible through this endpoint. See above for details. 
- 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database.
+ 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database or has not been contributed by the user signed with the request.
 
 #### Response
 
-An array [[Comment API response]] objects.
-
-#### Example
-
-````````````````````````````
-{
-    "id": 67,
-    "text": "Really? I think the smørrebrød is not authentic",
-    "creator": {
-        "id": 423,
-        "display_name": "Brian Laudrup"
-    },
-    "respondsto" 66,
-    "created_at": "2014-06-05T11:31:02.615Z",
-    "responses": []
-}
-````````````````````````````
+N/A
