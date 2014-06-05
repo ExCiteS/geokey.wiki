@@ -64,5 +64,15 @@ An array [[Comment API response]] objects.
 #### Example
 
 ````````````````````````````
-
+{
+    "id": 67,
+    "text": "Really? I think the smørrebrød is not authentic",
+    "creator": {
+        "id": 423,
+        "display_name": "Brian Laudrup"
+    },
+    "respondsto" 66,
+    "created_at": "2014-06-05T11:31:02.615Z",
+    "responses": []
+}
 ````````````````````````````
