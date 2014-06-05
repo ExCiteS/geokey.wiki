@@ -29,59 +29,27 @@ The `properties` object further contains an arbitrary number of members represen
 
 ````````````````````````````
 {
+    "type": "Feature",
     "geometry": {
         "type": "Point",
         "coordinates": [
-            -0.134040713310242,
-            51.52447878755655
+            -0.134046077728271,
+            51.52439200896907
         ]
     },
-    "observationtype": {
-        "id": 112,
-        "name": "observationtype 112",
-        "description": "observationtype 112 description",
-        "fields": [
-            {
-                "id": 48,
-                "name": "numericfield 24",
-                "key": "key_2",
-                "fieldtype": "NumericField",
-                "description": "numericfield 24 description",
-                "required": false,
-                "minval": null,
-                "maxval": null
-            },
-            {
-                "id": 47,
-                "name": "textfield 24",
-                "key": "key_1",
-                "fieldtype": "TextField",
-                "description": "textfield 24 description",
-                "required": false
-            }
-        ]
-    },
-    "type": "Feature",
-    "id": 95,
     "properties": {
-        "status": "active",
-        "observationtype": 112,
-        "review_comment": null,
-        "creator": {
-            "id": 907,
-            "display_name": "display_name906"
-        },
-        "updator": null,
-        "created_at": "2014-06-05T10:42:41.556Z",
-        "version": 1,
-        "location": {
-            "id": 211,
-            "name": "name_207",
-            "description": "name_207 description",
-            "created_at": "2014-06-05T10:42:41.522Z"
-        },
+        "key_1": "value 1",
         "key_2": 12,
-        "key_1": "value 1"
+        "observationtype": 27,
+        "location": {
+            "id": 25,
+            "name": "UCL",
+            "description": "UCL's main quad",
+            "status": "active",
+            "created_at": "2014-03-24T13:02:09.920Z",
+            "private": true,
+            "private_for_project": null
+        }
     }
 }
 ````````````````````````````
