@@ -1,6 +1,6 @@
 #### API endpoints
 
-Depending on your role within the project, there are different endpoints for getting a single observation. 
+Depending on your role within the project, there are different endpoints for getting all comments of an observation. 
 
 ##### Project Administrators
 
@@ -44,8 +44,7 @@ Code  |  Reason
 ------|-----------------------------------------
  200  |  The comments have been returned successfully.
  403  |  The observation is not accessible through this endpoint. See above for details. 
- 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database.
-
+ 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database or has not been contributed by the user signed with the request.
 #### Response
 
 An array [[Comment API response]] objects.
