@@ -1,3 +1,12 @@
+#### Response parameters
+
+Parameter   | Type      | Description
+------------|-----------|--------------------------------------
+id          | integer   |  A unique identifier for a comment
+text
+creator
+respondsto
+
 #### Example
 
 ```````
@@ -9,7 +18,6 @@
             "id": 422,
             "display_name": "Peter Schmeichel"
         },
-        "respondsto": null,
         "created_at": "2014-06-05T11:31:02.613Z",
         "responses": [
             {
@@ -19,7 +27,6 @@
                     "id": 423,
                     "display_name": "Brian Laudrup"
                 },
-                "respondsto": 66,
                 "created_at": "2014-06-05T11:31:02.615Z",
                 "responses": []
             }
@@ -32,7 +39,6 @@
             "id": 426,
             "display_name": "Mehmet Scholl"
         },
-        "respondsto": null,
         "created_at": "2014-06-05T11:31:02.622Z",
         "responses": []
     }
