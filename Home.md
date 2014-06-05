@@ -57,6 +57,7 @@ Welcome to the Open Community Maps Wiki.
   * [[Get a list of locations for a project]]
   * [[Update a location]]
   * Comments
+    * [[Get all comments to an observation]]
     * [[Add a comment to an observation]]
     * [[Update a comment]]
     * [[Delete a comment]]
