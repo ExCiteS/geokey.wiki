@@ -59,5 +59,4 @@ Welcome to the Open Community Maps Wiki.
   * Comments
     * [[Get all comments to an observation]]
     * [[Add a comment to an observation]]
-    * [[Update a comment]]
     * [[Delete a comment]]
