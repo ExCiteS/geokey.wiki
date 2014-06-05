@@ -32,17 +32,28 @@ Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
 view_id         | Integer   | Optional. The unique identifier for the view.
-observation_id  | Integer   | Optional. The unique identifier for the observation.
+observation_id  | Integer   | The unique identifier for the observation.
 
 #### Request body parameters
 
-N/A 
+Parameter       | Type      | Description
+----------------|-----------|--------------------------------------
+text            | String    | The content of the comment
+respondsto      | Integer   | The ID of a comment this comment responds to.
+
+```
+{
+    "text": "Really? I think the smørrebrød is not authentic."
+    "respondsto": 66
+}
+```
 
 #### Response codes
 
 Code  |  Reason
 ------|-----------------------------------------
- 200  |  The comments have been returned successfully.
+ 201  |  The comment has been created successfully.
+ 400  |  The comment you try to respond to is not a comment to this observation.
  403  |  The observation is not accessible through this endpoint. See above for details. 
  404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database.
 
