@@ -1,4 +1,4 @@
-#### Reponse parameters
+#### Response parameters
 
 Parameter   | Type      | Description
 ------------|-----------|--------------------------------------
