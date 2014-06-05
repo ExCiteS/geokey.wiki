@@ -38,7 +38,6 @@ A [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-colle
             "properties": {
                 "name": "Victoria Memorial",
                 "description": "It's at Buckingham Palace",
-                "status": "active",
                 "created_at": "2014-04-23T10:20:18.799Z"
             }
         }
