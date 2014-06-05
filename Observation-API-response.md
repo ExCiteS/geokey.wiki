@@ -12,6 +12,7 @@ observationtype | integer    | The unique identifier of the observation type use
 location        | Object     | A [[Location API response]] object, without geometry.
 creator         | Object     | A [[User API response]] representing the creator of the observation
 updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated.
+review_comment  | String     | If the observation has been flagged for review, this is the comment on the review.
 
 The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
 
