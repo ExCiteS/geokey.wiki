@@ -55,7 +55,7 @@ Code  |  Reason
  201  |  The comment has been created successfully.
  400  |  The comment you try to respond to is not a comment to this observation.
  403  |  The observation is not accessible through this endpoint. See above for details. 
- 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database.
+ 404  |  The project identified by the given ID could not be found in the database. <br> The view identified by the given ID could not be found in the database. <br> The observation identified by the given ID could not be found in the database or has not been contributed by the user signed with the request.
 
 #### Response
 
