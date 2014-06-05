@@ -70,9 +70,6 @@ Code  |  Reason
 A [[Observation API response]] object. 
 
 ````````````````````````````
-#### Example
-
-````````````````````````````
 {
     "geometry": {
         "type": "Point",
