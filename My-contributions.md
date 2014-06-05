@@ -9,7 +9,6 @@ This endpoint is available to project contributors only. If you are not a projec
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-view_id         | Integer   | A unique identifier for the view.
 
 #### Request body parameters
 
