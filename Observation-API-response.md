@@ -9,7 +9,9 @@ status          | String     | The status of the observation can be either `acti
 version         | integer    | The current update iteration of the observation.
 created_at      | DateTime   | Date when the observation has been created of last updated. 
 observationtype | integer    | The unique identifier of the observation type used with this contribution.
-location        | Object     | An [[Location API response]] object, without geometry.
+location        | Object     | A [[Location API response]] object, without geometry.
+creator         | Object     | A [[User API response]] representing the creator of the observation
+updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated.
 
 The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
 
