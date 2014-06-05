@@ -43,6 +43,7 @@ responses   | Array     | Array of comments, that respond to this comment.
             "id": 426,
             "display_name": "Mehmet Scholl"
         },
+        "respondsto" null,
         "created_at": "2014-06-05T11:31:02.622Z",
         "responses": []
     }
