@@ -1,6 +1,6 @@
 #### API endpoints
 
-Depending on your role within the project, there are different endpoints for getting a single observation. 
+Depending on your role within the project, there are different endpoints to a comment to an observation. 
 
 ##### Project Administrators
 
