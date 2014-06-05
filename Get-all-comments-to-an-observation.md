@@ -73,29 +73,6 @@ An array [[Comment API response]] objects.
                 },
                 "respondsto": 66,
                 "created_at": "2014-06-05T11:31:02.615Z",
-                "responses": [
-                    {
-                        "id": 68,
-                        "text": "Comment number 63",
-                        "creator": {
-                            "id": 424,
-                            "display_name": "display_name423"
-                        },
-                        "respondsto": 67,
-                        "created_at": "2014-06-05T11:31:02.617Z",
-                        "responses": []
-                    }
-                ]
-            },
-            {
-                "id": 69,
-                "text": "Comment number 64",
-                "creator": {
-                    "id": 425,
-                    "display_name": "display_name424"
-                },
-                "respondsto": 66,
-                "created_at": "2014-06-05T11:31:02.620Z",
                 "responses": []
             }
         ]
