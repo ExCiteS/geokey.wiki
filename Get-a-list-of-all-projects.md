@@ -27,7 +27,8 @@ An array of minified [[Project API response]] objects.
     "id": 26,
     "name": "The project name", 
     "description": "A project description",
-    "is_involved": true
+    "is_involved": true,
+    "num_views": 1
   }
 ]
 ```````````````````````````````
