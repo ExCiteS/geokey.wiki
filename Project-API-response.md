@@ -10,6 +10,7 @@ isprivate   | Boolean   |  Indicates if the project is a private project.
 is_admin    | Boolean   |  Indicates if the requesting user is admin of the project.
 is_involved | Boolean   |  Indicates if the requesting user is involved in the project, i.e. she is either admin or member of one of the user groups assigned to the project.
 can_contribute | Boolean   | Indicates if the requesting user can contribute to the project.
+num_views   | Integer   | The number of views the requesting user is allowed to access.
 views       | Array     | A list of [[View API Response]] objects assigned to this project.
 observationtypes | Array | A list of [[Observation Type API Response]] objects assigned to the project
 
