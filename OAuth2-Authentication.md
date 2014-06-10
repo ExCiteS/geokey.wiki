@@ -22,9 +22,21 @@ Name            | Type     | Description
 
 ### Community Maps redirects back to your site
 
+If the user authorises the application Community Maps redirects back to your site with a temporary token in the `code` parameter. Use the temporary token to request the actual access token from Community Maps. 
+
 ```
 POST http://[your_host]/oauth/access_token
 ```
+
+#### Parameters
+
+Name              | Type     | Description
+------------------|----------|-----------------------------------
+`grant_type`      | `string` | Must be `authorization_code`
+`code`            | `string` | **Required.** The temporary `code` that has been sent to the client in the previous step.
+`redirect_uri`    | `string` | **Required.** The URL in your app where the users are redirected to after authorisation.
+`client_id`       | `string` | **Required.** The Client ID that has been issued when you registered your application.
+`client_secret`   | `string` | **Required.** The Client Secret that has been issued when you registered your application.
 
 ### Sign the request to the API
 
