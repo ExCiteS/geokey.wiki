@@ -38,8 +38,20 @@ Name              | Type     | Description
 `client_id`       | `string` | **Required.** The Client ID that has been issued when you registered your application.
 `client_secret`   | `string` | **Required.** The Client Secret that has been issued when you registered your application.
 
+#### Example response
+
+```
+{
+    "access_token": "07b46ad2cb2a37125049f1a3539c625cea8b035f",
+    "token_type": "Bearer",
+    "expires_in": 2591999,
+    "scope": "read"
+}
+```
+
 ### Sign the request to the API
 
 ```
 Authorization: Bearer [YOUR_OAUTH_TOKEN]
 ```
+
