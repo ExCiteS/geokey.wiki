@@ -35,6 +35,7 @@ A full [[Project API response]] object.
   "is_admin": true,
   "is_involved": true,
   "can_contribute": true,
+  "num_observations" : 12,
   "views": [
     {
       "id": 3,
