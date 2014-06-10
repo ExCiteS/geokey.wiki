@@ -12,6 +12,7 @@ is_involved | Boolean   |  Indicates if the requesting user is involved in the p
 can_contribute | Boolean   | Indicates if the requesting user can contribute to the project.
 num_views   | Integer   | The number of views the requesting user is allowed to access.
 num_observations | Integer   | The overall number of observations contributed to the project.
+user_contributions | Integer   | The number of observations the user signed with the request has contributed to the project.
 views       | Array     | A list of [[View API Response]] objects assigned to this project.
 observationtypes | Array | A list of [[Observation Type API Response]] objects assigned to the project
 
@@ -27,6 +28,9 @@ observationtypes | Array | A list of [[Observation Type API Response]] objects a
   "is_admin": true,
   "is_involved": true,
   "can_contribute": true,
+  "user_contributions": 12,
+  "num_observations": 30,
+  "num_views": 1,
   "views": [
     {
       "id": 3,
