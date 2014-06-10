@@ -42,7 +42,7 @@ Name              | Type     | Description
 
 ```
 {
-    "access_token": "07b46ad2cb2a37125049f1a3539c625cea8b035f",
+    "access_token": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
     "token_type": "Bearer",
     "expires_in": 2591999,
     "scope": "read"
@@ -56,6 +56,6 @@ Using the access token your application can make requests to Community Maps on b
 Sign the request by setting the `Authorization` header in the request.
 
 ```
-Authorization: Bearer 07b46ad2cb2a37125049f1a3539c625cea8b035f
+Authorization: Bearer XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
