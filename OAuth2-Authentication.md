@@ -51,7 +51,11 @@ Name              | Type     | Description
 
 ### Sign the request to the API
 
+Using the access token your application can make requests to Community Maps on behalf of the user.
+
+Sign the request by setting the `Authorization` header in the request.
+
 ```
-Authorization: Bearer [YOUR_OAUTH_TOKEN]
+Authorization: Bearer 07b46ad2cb2a37125049f1a3539c625cea8b035f
 ```
 
