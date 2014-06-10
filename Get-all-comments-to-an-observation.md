@@ -32,7 +32,7 @@ Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
 view_id         | Integer   | Optional. The unique identifier for the view.
-observation_id  | Integer   | Optional. The unique identifier for the observation.
+observation_id  | Integer   | The unique identifier for the observation.
 
 #### Request body parameters
 
