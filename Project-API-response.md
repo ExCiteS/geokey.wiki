@@ -32,7 +32,8 @@ observationtypes | Array | A list of [[Observation Type API Response]] objects a
       "name": "View name",
       "description": "View description",
       "status": "active"
-      "created_at": "2014-03-13T15:42:31.982Z"
+      "created_at": "2014-03-13T15:42:31.982Z",
+      "num_observations": 15
     }
   ],
   "observationtypes": [
