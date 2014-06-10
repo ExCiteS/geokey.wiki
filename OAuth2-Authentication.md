@@ -16,9 +16,9 @@ GET http://[your_host]/oauth2/authorize/
 
 Name            | Type     | Description
 ----------------|----------|-----------------------------------
-`client_id`     | `string` | *Required* The Client ID that has been issued when you registered your application.
-`redirect_url`  | `string` | *Required* The URL the user is being redirected to after authorisation.
-`response_type` | `string` | *Required* Must be `token`
+`client_id`     | `string` | **Required** The Client ID that has been issued when you registered your application.
+`redirect_url`  | `string` | **Required** The URL the user is being redirected to after authorisation.
+`response_type` | `string` | **Required** Must be `token`
 
 ### Community Maps redirects back to your site
 
