@@ -12,3 +12,14 @@ This section describes how to use Oauth2 to sign requests from web sites.
 GET http://[your_host]/oauth2/authorize/
 ```
 
+### Community Maps redirects back to your site
+
+```
+POST http://[your_host]/oauth/access_token
+```
+
+### Sign the request to the API
+
+```
+Authorization: Bearer [YOUR_OAUTH_TOKEN]
+```
