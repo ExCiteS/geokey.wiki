@@ -36,6 +36,8 @@ A full [[Project API response]] object.
   "is_involved": true,
   "can_contribute": true,
   "num_observations" : 12,
+  "user_contributions": 12,
+  "num_views": 1,
   "views": [
     {
       "id": 3,
