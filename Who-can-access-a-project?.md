@@ -3,6 +3,8 @@ Generally speaking, there are two classes of projects:
 * A **public project** is accessible to anyone.
 * A **private project** is accessible to anyone.
 
+blah
+
                 | Public project<br>no public views | Public project<br>at least one public view | Private project<br>no public views | Private project<br>at least one public view
 ----------------|:--------------:|:--------------:|:--------------:|:--------------:
 Admin | yes | yes | yes | yes
