@@ -8,7 +8,7 @@ Each project has a number of views that are used to access data. Again, there ar
 * A **public view** is accessible to anyone who has access to the project.
 * A **private view** is only accessible to project administrators and any user that is member of one of the user groups that are assigned to that specific view.
 
-The following exceptions are made when granting access to a project.
+#### Exceptions for granting access to a project
 
 * A public project that has no public views is not accessible to
   * Anonymous users.
