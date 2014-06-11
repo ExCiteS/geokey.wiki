@@ -11,6 +11,7 @@ Welcome to the Open Community Maps Wiki.
 * [[Contributing]]
 * [[Data Model]]
 * [[Platform Code Structure]]
+* [[How can access a project?]]
 
 ### AJAX API
 * Projects
