@@ -1,0 +1,2 @@
+                 | Admin       | Contributor / Moderator | Member of a user group, which is assigned to at least one view | Member of a user group, which is assigned to none of the views | Registered user, who is not assigned to the project / Anonymous user
+----------------------------------------------------------------------------------------------------------------
