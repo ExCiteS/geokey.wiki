@@ -17,7 +17,7 @@ Each project has a number of views that are used to access data. Again, there ar
 * A public project that has no public views is not accessible to
   * Members of user groups that have no moderation or contribution permission in the project and are not assigned to any of the views.
 
-See the following table for clarification.
+**See the following table for clarification.**
 
 
                 | Public project<br>no public views | Public project<br>at least one public view | Private project<br>no public views | Private project<br>at least one public view
