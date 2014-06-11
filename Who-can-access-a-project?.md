@@ -14,6 +14,8 @@ Each project has a number of views that are used to access data. Again, there ar
   * Anonymous users.
   * Members of user groups that have no moderation or contribution permission in the project and are not assigned to any of the views.
   * Registered users who are not assigned to any of the user groups in that project.
+* A public project that has no public views is not accessible to
+  * Members of user groups that have no moderation or contribution permission in the project and are not assigned to any of the views.
 
 See the following table for clarification.
 
