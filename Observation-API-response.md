@@ -6,9 +6,9 @@ An observation response object is encoded in [GeoJSON](http://geojson.org/). The
 Parameter       | Type       | Description                          | Compact object | Complete object
 ----------------|------------|--------------------------------------|----------------|------------------
 status          | String     | The status of the observation can be either `active` or `review`. | ✔ | ✔
-version         | integer    | The current update iteration of the observation.
-created_at      | DateTime   | Date when the observation has been created of last updated. 
-observationtype | integer    | The unique identifier of the observation type used with this contribution.
+version         | integer    | The current update iteration of the observation. | ✔ | ✔
+created_at      | DateTime   | Date when the observation has been created of last updated. | ✔ | ✔
+observationtype | integer    | A compact [[ObervationType API response]] objects. | ✔ | ✔
 location        | Object     | A [[Location API response]] object, without geometry.
 creator         | Object     | A [[User API response]] representing the creator of the observation
 updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated.
