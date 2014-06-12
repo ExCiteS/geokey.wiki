@@ -8,13 +8,13 @@ Parameter       | Type       | Description                          | Compact ob
 status          | String     | The status of the observation can be either `active` or `review`. | ✔ | ✔
 version         | integer    | The current update iteration of the observation. | ✔ | ✔
 created_at      | DateTime   | Date when the observation has been created of last updated. | ✔ | ✔
-observationtype | integer    | A compact [[ObervationType API response]] objects. | ✔ | ✔
-location        | Object     | A [[Location API response]] object, without geometry.
-creator         | Object     | A [[User API response]] representing the creator of the observation
-updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated.
-review_comment  | String     | If the observation has been flagged for review, this is the comment on the review.
+observationtype | integer    | A compact [[Observation Type API Response]] objects. | ✔ | ✔
+location        | Object     | A compact [[Location API response]] object, without geometry. | ✔ | ✔
+creator         | Object     | A [[User API response]] representing the creator of the observation | ✔ | ✔
+updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated. | ✔ | ✔
+review_comment  | String     | If the observation has been flagged for review, this is the comment on the review. | ✔ | ✔
 
-The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
+The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation. These members are not included in a compact object.
 
 #### Example
 
