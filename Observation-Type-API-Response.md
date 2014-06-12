@@ -1,12 +1,12 @@
 #### Response parameters
 
-Parameter   | Type      | Description
-------------|-----------|-------------------------------------------
-id          | Integer   | A unique identifier for the feature type.
-name        | String    | A name for the feature type.
-description | String    | A detailed description of the nature of the feature type.
-status      | String    | `active` or `inactive`
-fields      | Array     | An Array of [[Field API Response]] objects.
+Parameter   | Type      | Description                               | Compact object | Complete object
+------------|-----------|-------------------------------------------|----------------|----------------
+id          | Integer   | A unique identifier for the feature type. | ✔ | ✔
+name        | String    | A name for the feature type. | ✔ | ✔
+description | String    | A detailed description of the nature of the feature type. |   | ✔
+status      | String    | `active` or `inactive` |  | ✔
+fields      | Array     | An Array of [[Field API Response]] objects. |  | ✔
 
 #### Example response
 
