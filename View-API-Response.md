@@ -9,7 +9,7 @@ status      | String   | `active` only
 isprivate   | String   | Indicates if the view is only accessible by members of user groups assigned to the view (`true`) or by everyone who has access to the project (`false`)
 created_at  | Timestamp |  Date and time, when the project was created
 num_observations | Integer | The number of observations accessible through that view.
-observations | Object | [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-collection-objects) of [Observation API response] objects accessible through this view.
+observations | Object | [GeoJSON FeatureCollection](http://geojson.org/geojson-spec.html#feature-collection-objects) of [[Observation API response]] objects accessible through this view.
 
 
 
