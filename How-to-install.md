@@ -11,7 +11,7 @@
   - There's a bug in django-oauth-provider causing the OAuth endpoints not to work properly; Hence, the package has to be updated to the latest commit to the master branch:
 `pip install git+git://github.com/caffeinehit/django-oauth2-provider.git`
 9. Change the database settings
-  - Copy the file `project.sample.py` to `project.py`
-  - Change the settings in `project.py`
+  - Copy the file `core/settings/project.sample.py` to `core/settings/project.py`
+  - Change the settings in `core/settings/project.py`
 10. Setup the DB: `python manage.py syncdb --migrate`
 11. Run the server; e.g. `python manage.py runserver 0.0.0.0:8000`
