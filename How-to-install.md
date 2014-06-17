@@ -11,5 +11,5 @@
   - There's a bug in django-oauth-provider causing the OAuth endpoints not to work properly; Hence, the package has to be updated to the latest commit to the master branch:
 `pip install git+git://github.com/caffeinehit/django-oauth2-provider.git`
 9. Change the database settings in opencomap/settings.py according to your database name and user credentials
-10. Setup the DB: python manage.py syncdb --migrate
+10. Setup the DB: `python manage.py syncdb --migrate`
 11. Run the server; e.g. `python manage.py runserver 0.0.0.0:8000`
