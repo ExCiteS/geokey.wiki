@@ -51,6 +51,7 @@ description         | text                    | A detailed description of the na
 users               | [User](#user)           | A set of users that are members of this group. 
 project             | [Project](#project)     | A reference to the project this user group is assigned to.
 can_contribute      | boolean                 | Indicates if the members of the user group can contribute to the project.
+can_moderate        | boolean                 | Indicates if members of the group can moderate data in the view.
 
 ### ViewUserGroup
 
@@ -60,7 +61,6 @@ Field name          | Type                    | Description
 --------------------|-------------------------|------------
 usergroup           | [UserGroup](#usergroup) | Reference to the user group of the relation
 view                | [View](#view)           | Reference to the view of the relation
-can_moderate        | boolean                 | Indicates if members of the group can moderate data in the view.
 can_read            | boolean                 | Indicates if members of the group can read data in the view.
 can_view            | boolean                 | Indicates if members of the group can view data in the view.
 
