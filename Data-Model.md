@@ -40,6 +40,7 @@ email               | email                   | The email address of the user. I
 display_name        | varchar(50)             | A display name chosen by the user.
 is_active           | boolean                 | Indicates if the user is active.
 date_joined         | DateTime                | The date the user registered to the platform.
+is_superuser        | boolean                 | Indicates if the user is super user in the system.
 
 ### UserGroup
 
