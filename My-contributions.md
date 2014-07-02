@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/mycontributions/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
