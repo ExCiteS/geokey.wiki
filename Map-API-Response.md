@@ -17,18 +17,16 @@ contributions | Object | [GeoJSON FeatureCollection](http://geojson.org/geojson-
 
 ````````````````````````````
 {
-  "view": {
-    "id": 66, 
-    "name": "View name", 
-    "description": "View description",
-    "status": "active", 
-    "isprivate": ture, 
-    "created_at": "2014-01-23T12:30:48.231Z",
-    "num_observations": 15,
-    "observations": {
-      "type": "FeatureCollection",
-      "features": [...]
-    }
+  "id": 66, 
+  "name": "View name", 
+  "description": "View description",
+  "status": "active", 
+  "isprivate": ture, 
+  "created_at": "2014-01-23T12:30:48.231Z",
+  "num_observations": 15,
+  "observations": {
+    "type": "FeatureCollection",
+    "features": [...]
   }
 }
 ````````````````````````````
