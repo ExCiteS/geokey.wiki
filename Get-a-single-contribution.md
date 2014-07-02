@@ -106,7 +106,8 @@ A full [[Contribution API response]] object.
             "created_at": "2014-06-05T10:42:41.522Z"
         },
         "key_2": 12,
-        "key_1": "value 1"
+        "key_1": "value 1",
+        "comments": [...]
     }
 }
 ````````````````````````````
