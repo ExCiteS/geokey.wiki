@@ -107,7 +107,7 @@ A full [[Contribution API response]] object.
         },
         "key_2": 12,
         "key_1": "value 1",
-        "comments": [...]
+        "comments": []
     }
 }
 ````````````````````````````
