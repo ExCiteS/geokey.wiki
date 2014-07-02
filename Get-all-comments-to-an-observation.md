@@ -4,7 +4,7 @@ Depending on your role within the project, there are different endpoints for get
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/maps/all-contributions/:contribution_id/comments/`
+* API endpoint: `/api/projects/:project_id/maps/all-contributions/contributions/:contribution_id/comments/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/maps/my-contributions/:contribution_id/comments/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/contributions/:contribution_id/comments/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/maps/:map_id/:contribution_id/comments/`
+* API endpoint: `/api/projects/:project_id/maps/:map_id/contributions/:contribution_id/comments/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
