@@ -7,7 +7,7 @@
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-map_id         | Integer   | A unique identifier for the view.
+map_id          | Integer   | A unique identifier for the map.
 
 #### Request body parameters
 
@@ -17,19 +17,19 @@ N/A
 
 Code  |  Reason
 ------|-----------------------------------------
- 200  |  The view has been returned successfully.
- 403  |  The user that has been identified with the request is not eligible to access the view.
- 404  |  The view identified by the given ID could not be found in the database, has been deleted or has not been assigned to the project.
+ 200  |  The map has been returned successfully.
+ 403  |  The user that has been identified with the request is not eligible to access the map.
+ 404  |  The map identified by the given ID could not be found in the database, has been deleted or has not been assigned to the project.
 
 #### Response
 
-A [[View API response]] object.
+A [[Map API response]] object.
 
 ````````````````````````````
 {
   "id": 66, 
-  "name": "View name", 
-  "description": "View description",
+  "name": "Map name", 
+  "description": "Map description",
   "status": "active", 
   "created_at": "2014-01-23T12:30:48.231Z"
   "observations": {
