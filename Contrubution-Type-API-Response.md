@@ -2,9 +2,9 @@
 
 Parameter   | Type      | Description                               | Compact object | Complete object
 ------------|-----------|-------------------------------------------|----------------|----------------
-id          | Integer   | A unique identifier for the feature type. | ✔ | ✔
-name        | String    | A name for the feature type. | ✔ | ✔
-description | String    | A detailed description of the nature of the feature type. |   | ✔
+id          | Integer   | A unique identifier for the contribution type. | ✔ | ✔
+name        | String    | A name for the contribution type. | ✔ | ✔
+description | String    | A detailed description of the nature of the contribution type. |   | ✔
 status      | String    | `active` or `inactive` |  | ✔
 fields      | Array     | An Array of [[Field API Response]] objects. |  | ✔
 
