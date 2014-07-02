@@ -18,7 +18,7 @@ N/A
 
 Code  |  Reason
 ------|-----------------------------------------
- 200  |  The view has been returned successfully.
+ 200  |  The map has been returned successfully.
  403  |  The user signed with the request is not allowed to access the project. <br> The user is not an administrator of the project.
  404  |  The project was not found in the data base.
 
