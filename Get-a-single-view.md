@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/views/:view_id/`
+* API endpoint: `/api/projects/:project_id/maps/:map_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -7,7 +7,7 @@
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-view_id         | Integer   | A unique identifier for the view.
+map_id         | Integer   | A unique identifier for the view.
 
 #### Request body parameters
 
