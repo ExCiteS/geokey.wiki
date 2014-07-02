@@ -4,7 +4,7 @@ Depending on your role within the project, there are different endpoints for get
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/observations/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/all-contributions/:observation_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/mycontributions/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/:observation_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/views/:view_id/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/:view_id/contributions/:observation_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
