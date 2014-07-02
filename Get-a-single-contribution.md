@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/maps/:view_id/contributions/:contribution_id/`
+* API endpoint: `/api/projects/:project_id/maps/:map_id/contributions/:contribution_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
