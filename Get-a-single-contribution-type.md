@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/observationtypes/:observationtype_id/`
+* API endpoint: `/api/projects/:project_id/contributiontypes/:contributiontype_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -7,7 +7,7 @@
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-observationtype_id | Integer   | A unique identifier for the observationtype.
+contributiontype_id | Integer   | A unique identifier for the contribution type.
 
 #### Request body parameters
 
@@ -17,13 +17,13 @@ N/A
 
 Code  |  Reason
 ------|-----------------------------------------
- 200  |  The observation type has been returned successfully.
- 403  |  The user that has been identified with the request is eligible to access the observation type.
- 404  |  The observation type identified by the given ID could not be found in the database, has been deleted or has not been assigned to the project.
+ 200  |  The contribution type has been returned successfully.
+ 403  |  The user that has been identified with the request is eligible to access the contribution type.
+ 404  |  The contribution type identified by the given ID could not be found in the database, has been deleted or has not been assigned to the project.
 
 #### Response
 
-A [[Observation Type API response]] object.
+A [[Contribution Type API response]] object.
 
 ````````````````````````````
 {
