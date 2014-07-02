@@ -4,7 +4,7 @@ Depending on your role within the project, there are different endpoints for get
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/maps/all-contributions/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/all-contributions/:contribution_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/maps/my-contributions/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/:contribution_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/maps/:view_id/contributions/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/:view_id/contributions/:contribution_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -32,7 +32,7 @@ Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
 view_id         | Integer   | Optional. The unique identifier for the view.
-observation_id  | Integer   | Optional. The unique identifier for the observation.
+contribution_id  | Integer   | Optional. The unique identifier for the observation.
 
 #### Request body parameters
 
@@ -48,7 +48,7 @@ Code  |  Reason
 
 #### Response
 
-A full [[Observation API response]] object.
+A full [[Contribiton API response]] object.
 
 #### Example
 
@@ -61,7 +61,7 @@ A full [[Observation API response]] object.
             51.52447878755655
         ]
     },
-    "observationtype": {
+    "contributiontype": {
         "id": 112,
         "name": "observationtype 112",
         "description": "observationtype 112 description",
@@ -90,7 +90,7 @@ A full [[Observation API response]] object.
     "id": 95,
     "properties": {
         "status": "active",
-        "observationtype": 112,
+        "contributiontype": 112,
         "review_comment": null,
         "creator": {
             "id": 907,
