@@ -8,7 +8,7 @@ Parameter       | Type       | Description                          | Compact ob
 status          | String     | The status of the observation can be either `active` or `review`. | ✔ | ✔
 version         | integer    | The current update iteration of the observation. | ✔ | ✔
 created_at      | DateTime   | Date when the observation has been created of last updated. | ✔ | ✔
-contributiontype | integer    | A compact [[Observation Type API Response]] objects. | ✔ | ✔
+contributiontype | integer    | A compact [[Contribution Type API Response]] objects. | ✔ | ✔
 location        | Object     | A compact [[Location API response]] object, without geometry. | ✔ | ✔
 creator         | Object     | A [[User API response]] representing the creator of the observation | ✔ | ✔
 updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated. | ✔ | ✔
