@@ -48,7 +48,7 @@ Code  |  Reason
 
 #### Response
 
-A full [[Contribiton API response]] object.
+A full [[Contribution API response]] object.
 
 #### Example
 
