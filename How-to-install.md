@@ -3,8 +3,8 @@
 3. Enable PostGIS and hstore extensions:
   - `CREATE EXTENSION postgis;`
   - `CREATE EXTENSION hstore;`
-4. Install pip: `sudo install python-pip`
-5. Install git: `sudo install git`
+4. Install pip: `sudo apt-get install python-pip`
+5. Install git: `sudo apt-get install git`
 6. Checkout master branch: `git clone https://github.com/ExCiteS/opencommunitymaps.git`
 7. `cd opencommunitymaps`
 8. `pip install -r requirements.txt` (You may have to install the Python development headers beforehand: `sudo apt-get install python-dev`
