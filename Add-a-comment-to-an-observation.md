@@ -4,7 +4,7 @@ Depending on your role within the project, there are different endpoints to a co
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/observations/:observation_id/comments/`
+* API endpoint: `/api/projects/:project_id/maps/all-contributions/contributions/:observation_id/comments/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/mycontributions/:observation_id/comments/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/contributions/:observation_id/comments/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/views/:view_id/:observation_id/comments/`
+* API endpoint: `/api/projects/:project_id/maps/:maps_id/contributions/:observation_id/comments/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -31,7 +31,7 @@ This endpoint is available to members of user groups that are assigned to that v
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-view_id         | Integer   | Optional. The unique identifier for the view.
+map_id         | Integer   | Optional. The unique identifier for the map.
 observation_id  | Integer   | The unique identifier for the observation.
 
 #### Request body parameters
