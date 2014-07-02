@@ -35,10 +35,10 @@ A full [[Project API response]] object.
   "is_admin": true,
   "is_involved": true,
   "can_contribute": true,
-  "num_observations" : 12,
+  "num_contributions" : 12,
   "user_contributions": 12,
-  "num_views": 1,
-  "views": [
+  "num_maps": 1,
+  "maps": [
     {
       "id": 3,
       "name": "View name",
@@ -48,7 +48,7 @@ A full [[Project API response]] object.
       "num_observations": 15
     }
   ],
-  "observationtypes": [
+  "contributiontypes": [
     {
        "id": 17, 
        "name": "Trash bins", 
