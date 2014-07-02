@@ -4,7 +4,7 @@ Depending on your role within the project, there are different endpoints for upd
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/observations/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/all-contributions/:contribution_id/`
 * HTTP method: `PUT`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/mycontributions/:observation_id/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/:contribution_id/`
 * HTTP method: `PUT`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -20,7 +20,7 @@ This endpoint is available to project contributors only. If you are not a projec
 
 ##### Members of user groups assigned to views
 
-* API endpoint: `/api/projects/:project_id/views/:view_id/:observation_id/`
+* API endpoint: `/api/projects/:project_id/map/:map_id/:contribution_id/`
 * HTTP method: `PUT`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -31,8 +31,8 @@ This endpoint is available to members of user groups that are assigned to that v
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-view_id         | Integer   | **Optional.** A unique identifier for the view.
-observation_id  | Integer   | A unique identifier for the observation.
+map_id          | Integer   | **Optional.** A unique identifier for the view.
+contribution_id | Integer   | A unique identifier for the observation.
 
 #### Request body parameters
 
@@ -67,7 +67,7 @@ Code  |  Reason
 
 #### Response
 
-A [[Observation API response]] object. 
+A [[Contribution API response]] object. 
 
 ````````````````````````````
 {
@@ -78,7 +78,7 @@ A [[Observation API response]] object.
             51.52447878755655
         ]
     },
-    "observationtype": {
+    "contributiontype": {
         "id": 112,
         "name": "observationtype 112",
         "description": "observationtype 112 description",
@@ -107,7 +107,7 @@ A [[Observation API response]] object.
     "id": 95,
     "properties": {
         "status": "active",
-        "observationtype": 112,
+        "contributiontype": 112,
         "review_comment": null,
         "creator": {
             "id": 907,
