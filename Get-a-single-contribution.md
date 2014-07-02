@@ -4,7 +4,7 @@ Depending on your role within the project, there are different endpoints for get
 
 ##### Project Administrators
 
-* API endpoint: `/api/projects/:project_id/maps/all-contributions/:contribution_id/`
+* API endpoint: `/api/projects/:project_id/maps/all-contributions/contributions/:contribution_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -12,7 +12,7 @@ This endpoint is available to project administrators only. If you are not a proj
 
 ##### Project Contributors
 
-* API endpoint: `/api/projects/:project_id/maps/my-contributions/:contribution_id/`
+* API endpoint: `/api/projects/:project_id/maps/my-contributions/contributions/:contribution_id/`
 * HTTP method: `GET`
 * Authorisation: [[OAuth2 Authentication]]
 
