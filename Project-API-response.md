@@ -29,19 +29,19 @@ contributionstypes | Array | A list of [[Contribution Type API Response]] object
   "is_involved": true,
   "can_contribute": true,
   "user_contributions": 12,
-  "num_observations": 30,
-  "num_views": 1,
-  "views": [
+  "num_contributions": 30,
+  "num_maps": 1,
+  "maps": [
     {
       "id": 3,
-      "name": "View name",
-      "description": "View description",
+      "name": "Map name",
+      "description": "Map description",
       "status": "active"
       "created_at": "2014-03-13T15:42:31.982Z",
       "num_observations": 15
     }
   ],
-  "observationtypes": [
+  "contributiontypes": [
     {
       "id": 17, 
        "name": "Trash bins", 
