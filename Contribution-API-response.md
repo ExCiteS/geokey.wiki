@@ -14,6 +14,7 @@ creator         | Object     | A [[User API response]] representing the creator 
 updator         | Object     | A [[User API response]] representing the user who updated the observation. Is `null` if the observation has not been updated. | ✔ | ✔
 review_comment  | String     | If the observation has been flagged for review, this is the comment on the review. | ✔ | ✔
 comments         | Array     | An array of [[Comment API response]] objects of all comments for the contribution. |   | ✔
+is_owner  | Boolean     | Indicates if the requesting user is owner of the observation. | ✔ | ✔
 
 The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation. These members are not included in a compact object.
 
