@@ -10,6 +10,7 @@ isprivate   | Boolean   |  Indicates if the project is a private project.
 is_admin    | Boolean   |  Indicates if the requesting user is admin of the project.
 is_involved | Boolean   |  Indicates if the requesting user is involved in the project, i.e. she is either admin or member of one of the user groups assigned to the project.
 can_contribute | Boolean   | Indicates if the requesting user can contribute to the project.
+can_moderate  | Boolean   | Indicates if the requesting user can moderate data in the project.
 can_access_all_contributions | Boolean   | Indicates if the requesting user can access the all-contributions map.
 num_maps   | Integer   | The number of views the requesting user is allowed to access.
 num_contributions | Integer   | The overall number of observations contributed to the project.
