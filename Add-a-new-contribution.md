@@ -1,4 +1,4 @@
-* API endpoint: `/api/projects/:project_id/observations/`
+* API endpoint: `/api/projects/:project_id/contributions/`
 * HTTP method: `POST`
 * Authorisation: [[OAuth2 Authentication]]
 
@@ -14,16 +14,16 @@ Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 type            | String    | Must be `Feature`
 geometry        | String    | A valid [GeoJSON geometry](http://geojson.org/geojson-spec.html#geometry-objects).
-properties      | Object    | Attributes of the observation.
+properties      | Object    | Attributes of the contribution.
 
 ##### Properties object members
 
-Parameter       | Type      | Description
-----------------|-----------|--------------------------------------
-contributiontype | integer   | Unique identifier of the contribution type that should be user to validate the contribution.
-location        | Object    | Details of the location of the contribution. See [[Location API response]] for description. If `id` is present, the existing location will be user for the observation, otherwise a new observation will be created. 
+Parameter        | Type      | Description
+-----------------|-----------|--------------------------------------
+contributiontype | Integer   | Unique identifier of the contribution type that should be used to validate the contribution.
+location         | Object    | Details of the location of the contribution. See [[Location API response]] for description. If `id` is present, existing location will be used for the contribution, otherwise a new location will be created. 
 
-The `properties` object further contains an arbitrary number of members representing the fields defined through the observation type and their values for that specific observation.
+The `properties` object further contains an arbitrary number of members representing fields defined through the contribution type and their values for that specific contribution.
 
 ##### Example
 
@@ -59,7 +59,7 @@ The `properties` object further contains an arbitrary number of members represen
 Code  |  Reason
 ------|-----------------------------------------
  201  | The contribution has been saved successfully.
- 400  | The request data is not valid. This can be due to one the following reasons:<br>An existing location has been provided for the observation that is private an may not be used for contributions to the given project or the location does not exist.<br>One or more attributes provided with the observation not valid according to the contribution type definition.
+ 400  | The request data is not valid. This can be due to one the following reasons:<br>An existing location has been provided for the contribution that is private an may not be used for contributions to the given project, or the location does not exist.<br>One or more attributes provided with the contribution not valid according to the contribution type definition.
  403  | The user signed with request is not allowed to contribute to the project. 
  404  | The project identified by the given `project_id` could not be found in the database or the project has been deleted.
 
@@ -78,8 +78,8 @@ A [[Contribution API response]] object.
     },
     "contribution": {
         "id": 112,
-        "name": "observationtype 112",
-        "description": "observationtype 112 description",
+        "name": "contributiontype 112",
+        "description": "contributiontype 112 description",
         "fields": [
             {
                 "id": 48,
@@ -116,8 +116,8 @@ A [[Contribution API response]] object.
         "version": 1,
         "location": {
             "id": 211,
-            "name": "name_207",
-            "description": "name_207 description",
+            "name": "location 211",
+            "description": "location 211 description",
             "created_at": "2014-06-05T10:42:41.522Z"
         },
         "key_2": 12,
