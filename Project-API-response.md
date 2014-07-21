@@ -13,6 +13,7 @@ can_contribute | Boolean   | Indicates if the requesting user can contribute to 
 can_moderate  | Boolean   | Indicates if the requesting user can moderate data in the project.
 can_access_all_contributions | Boolean   | Indicates if the requesting user can access the all-contributions map.
 num_maps   | Integer   | The number of views the requesting user is allowed to access.
+num_contributions | Integer   | The overall number of locations available for new contributions to the project.
 num_contributions | Integer   | The overall number of observations contributed to the project.
 user_contributions | Integer   | The number of observations the user signed with the request has contributed to the project.
 maps       | Array     | A list of [[Map API Response]] objects assigned to this project.
