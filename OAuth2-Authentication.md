@@ -25,7 +25,7 @@ Name            | Type     | Description
 If the user authorises the application Community Maps redirects back to your site with a temporary token in the `code` parameter. Use the temporary token to request the actual access token from Community Maps. 
 
 ```
-POST http://[your_host]/oauth/access_token
+POST http://[your_host]/oauth2/access_token
 ```
 
 #### Parameters
