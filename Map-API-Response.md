@@ -23,8 +23,8 @@ contributions | Object | [GeoJSON FeatureCollection](http://geojson.org/geojson-
   "status": "active", 
   "isprivate": ture, 
   "created_at": "2014-01-23T12:30:48.231Z",
-  "num_observations": 15,
-  "observations": {
+  "num_contributions": 15,
+  "contributions": {
     "type": "FeatureCollection",
     "features": [...]
   }
