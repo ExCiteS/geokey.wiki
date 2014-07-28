@@ -32,7 +32,7 @@ A [[Map API response]] object.
   "description": "Map description",
   "status": "active", 
   "created_at": "2014-01-23T12:30:48.231Z"
-  "observations": {
+  "contributions": {
     "type": "FeatureCollection",
     "features": [...]
   }
