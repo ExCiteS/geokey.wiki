@@ -44,8 +44,8 @@ Welcome to the Open Community Maps Wiki.
 * Projects
   * [[Get a list of all projects]]
   * [[Get a single project]]
-* Observation types
-  * [[Get a single contribution type]]
+* Categories
+  * [[Get a single category]]
 * Views
   * [[Get a single view]]
   * [[My contributions]]
