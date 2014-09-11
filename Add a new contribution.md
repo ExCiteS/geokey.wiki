@@ -40,7 +40,7 @@ The `properties` object further contains an arbitrary number of members represen
     "properties": {
         "key_1": "value 1",
         "key_2": 12,
-        "contributiontype": 27,
+        "category": 27,
         "location": {
             "id": 25,
             "name": "UCL",
