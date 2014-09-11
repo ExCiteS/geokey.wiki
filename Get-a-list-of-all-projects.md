@@ -19,7 +19,7 @@ Code  |  Reason
 
 #### Response
 
-An array of minified [[Project API response]] objects.
+An array of compact [[Project API response]] objects.
 
 ```````````````````````````````
 [
