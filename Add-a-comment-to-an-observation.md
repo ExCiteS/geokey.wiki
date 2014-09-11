@@ -29,7 +29,7 @@ This endpoint is available to members of user groups that are assigned to that d
 Parameter       | Type      | Description
 ----------------|-----------|--------------------------------------
 project_id      | Integer   | A unique identifier for the project.
-map_id         | Integer   | Optional. The unique identifier for the map.
+category_id       | Integer   | Optional. The unique identifier for the map.
 observation_id  | Integer   | The unique identifier for the observation.
 
 #### Request body parameters
