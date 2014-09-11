@@ -122,8 +122,10 @@ A [[Contribution API response]] object.
             "description": "name_207 description",
             "created_at": "2014-06-05T10:42:41.522Z"
         },
-        "key_2": 12,
-        "key_1": "value 1"
+        "attributes": {
+            "key_2": 12,
+            "key_1": "value 1"
+        }
     }
 }
 ````````````````````````````
