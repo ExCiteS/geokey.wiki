@@ -32,14 +32,6 @@ project_id      | Integer   | A unique identifier for the project.
 grouping_id      | Integer   | Optional. The unique identifier for the view.
 contribution_id  | Integer   | The unique identifier for the contribution.
 
-#### Request URL parameters  
-
-Parameter       | Type      | Description
-----------------|-----------|--------------------------------------
-project_id      | Integer   | A unique identifier for the project.
-map_id          | Integer   | **Optional.** A unique identifier for the view.
-contribution_id | Integer   | A unique identifier for the observation.
-
 #### Request body parameters
 
 Parameter       | Type      | Description
@@ -57,7 +49,9 @@ The `properties` object contains an arbitrary number of members representing the
 ````````````````````````````
 {
     "properties": {
-        "key_2": 12
+         "attributes": {
+             "key_2": 12
+         }
      }
 }
 ````````````````````````````
@@ -68,7 +62,7 @@ Code  |  Reason
 ------|-----------------------------------------
  200  | The observation has been saved successfully.
  400  | One or more attributes provided with the observation not valid according to the observation type definition.
- 403  | The user signed with request is not allowed to edit the observation (refer to [API endpoints](#api-endpoints) for clearification). 
+ 403  | The user signed with request is not allowed to edit the observation (refer to [API endpoints](#api-endpoints) for clarification). 
  404  | The project identified by the given `project_id` could not be found in the database or the project has been deleted.
 
 #### Response
