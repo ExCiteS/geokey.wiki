@@ -23,7 +23,7 @@ Code  |  Reason
 
 #### Response
 
-A [[Map API response]] object.
+A [[Data grouping API response]] object.
 
 ````````````````````````````
 {
