@@ -29,7 +29,7 @@ The `properties` object further contains an arbitrary number of members represen
             51.52447878755655
         ]
     },
-    "contributiontype": {
+    "category": {
         "id": 112,
         "name": "observationtype 112",
         "description": "observationtype 112 description",
@@ -58,7 +58,7 @@ The `properties` object further contains an arbitrary number of members represen
     "id": 95,
     "properties": {
         "status": "active",
-        "contributiontype": 112,
+        "category": 112,
         "review_comment": null,
         "creator": {
             "id": 907,
@@ -73,8 +73,10 @@ The `properties` object further contains an arbitrary number of members represen
             "description": "name_207 description",
             "created_at": "2014-06-05T10:42:41.522Z"
         },
-        "key_2": 12,
-        "key_1": "value 1"
+        "attributes": {
+            "key_2": 12,
+            "key_1": "value 1"
+        }
     }
 }
 ````````````````````````````
