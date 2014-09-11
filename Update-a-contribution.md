@@ -78,7 +78,7 @@ A [[Contribution API response]] object.
             51.52447878755655
         ]
     },
-    "contributiontype": {
+    "category": {
         "id": 112,
         "name": "observationtype 112",
         "description": "observationtype 112 description",
@@ -107,7 +107,7 @@ A [[Contribution API response]] object.
     "id": 95,
     "properties": {
         "status": "active",
-        "contributiontype": 112,
+        "category": 112,
         "review_comment": null,
         "creator": {
             "id": 907,
