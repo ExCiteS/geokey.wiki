@@ -38,6 +38,10 @@ The `properties` object further contains an arbitrary number of members represen
         ]
     },
     "properties": {
+        "attributes": {
+            "key_1": "value 1",
+            "key_2": 12,
+        },
         "key_1": "value 1",
         "key_2": 12,
         "category": 27,
