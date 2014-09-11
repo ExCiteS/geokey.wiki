@@ -47,7 +47,7 @@ Welcome to the Open Community Maps Wiki.
 * Categories
   * [[Get a single category]]
 * Views
-  * [[Get a single data grouing]]
+  * [[Get a single data grouping]]
   * [[My contributions]]
   * [[All contributions in a project]]
 * Contributions
