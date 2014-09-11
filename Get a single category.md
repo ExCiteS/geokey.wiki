@@ -23,7 +23,7 @@ Code  |  Reason
 
 #### Response
 
-A [[Contribution Type API response]] object.
+A [[Category API response]] object.
 
 ````````````````````````````
 {
