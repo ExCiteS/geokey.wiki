@@ -20,7 +20,7 @@ properties      | Object    | Attributes of the contribution.
 
 Parameter        | Type      | Description
 -----------------|-----------|--------------------------------------
-category         | Integer   | Unique identifier of the contribution type that should be used to validate the contribution.
+category         | Integer   | Unique identifier of the category that should be used to validate the contribution.
 location         | Object    | Details of the location of the contribution. See [[Location API response]] for description. If `id` is present, existing location will be used for the contribution, otherwise a new location will be created. 
 
 The `properties` object further contains an arbitrary number of members representing fields defined through the contribution type and their values for that specific contribution.
@@ -59,7 +59,7 @@ The `properties` object further contains an arbitrary number of members represen
 Code  |  Reason
 ------|-----------------------------------------
  201  | The contribution has been saved successfully.
- 400  | The request data is not valid. This can be due to one the following reasons:<br>An existing location has been provided for the contribution that is private an may not be used for contributions to the given project, or the location does not exist.<br>One or more attributes provided with the contribution not valid according to the contribution type definition.
+ 400  | The request data is not valid. This can be due to one the following reasons:<br>An existing location has been provided for the contribution that is private an may not be used for contributions to the given project, or the location does not exist.<br>One or more attributes provided with the contribution not valid according to the category definition.
  403  | The user signed with request is not allowed to contribute to the project. 
  404  | The project identified by the given `project_id` could not be found in the database or the project has been deleted.
 
@@ -76,7 +76,7 @@ A [[Contribution API response]] object.
             51.52447878755655
         ]
     },
-    "contribution": {
+    "category": {
         "id": 112,
         "name": "contributiontype 112",
         "description": "contributiontype 112 description",
@@ -105,7 +105,7 @@ A [[Contribution API response]] object.
     "id": 95,
     "properties": {
         "status": "active",
-        "contributiontype": 112,
+        "category": 112,
         "review_comment": null,
         "creator": {
             "id": 907,
